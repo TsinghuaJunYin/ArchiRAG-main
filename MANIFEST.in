@@ -1,0 +1,7 @@
+include README.md LICENSE NOTICE.md
+include uv.lock requirements.txt requirements-gpu-cu118.txt requirements-ocr.txt requirements-ocr-gpu-cu118.txt requirements-vllm.txt
+include docs/architecture.md scripts/serve_archirag_qwen.sh
+include assets/01.png assets/02.png assets/03.png assets/04.png assets/05.png assets/06.png
+include data/archinstruct_qa/README.md data/archinstruct_qa/LICENSE.md
+include data/archinstruct_qa/0[1-8]_*.json data/archinstruct_qa/rag_dataset.json data/archinstruct_qa/record_source_map.json
+global-exclude *.py[cod]

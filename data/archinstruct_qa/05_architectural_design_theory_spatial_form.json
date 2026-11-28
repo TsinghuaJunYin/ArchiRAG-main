@@ -1,0 +1,411 @@
+{
+  "category_code": "05",
+  "category_zh": "建筑设计理论与空间形态原理",
+  "category_en": "Architectural Design Theory and Spatial-Form Principles",
+  "qa_count": 615,
+  "release_qa_count": 22,
+  "examples": [
+    {
+      "uid": "05-00206",
+      "query": "彭一刚在《中国古典园林分析》中如何评价《园冶》的地位？他认为该书系统总结了什么？",
+      "reference_answer": "彭一刚将其视为中国古代仅存的造园专著，认为它系统总结了当时的造园经验。",
+      "category_code": "05",
+      "category_zh": "建筑设计理论与空间形态原理",
+      "category_en": "Architectural Design Theory and Spatial-Form Principles",
+      "meta_info": {
+        "file_name": "中国古典园林分析_彭一刚.pdf",
+        "source_document_id": "pdf:中国古典园林分析_彭一刚.pdf",
+        "reference_page": [
+          1
+        ],
+        "pdf_physical_page": [
+          10
+        ]
+      }
+    },
+    {
+      "uid": "05-00208",
+      "query": "清代园林的一个重要特点就是集各地名园胜景于一园，具体采用了什么布局方法，承德避暑山庄中的康熙三十六景和乾隆三十六景是如何设置的？",
+      "reference_answer": "采用集锦式的布局方法把全园划分成为若干景区，并分别设置许多个风景点，承德避暑山庄有康熙三十六景和乾隆三十六景，每一风景点都有其独特的主题、意境和情趣。",
+      "category_code": "05",
+      "category_zh": "建筑设计理论与空间形态原理",
+      "category_en": "Architectural Design Theory and Spatial-Form Principles",
+      "meta_info": {
+        "file_name": "中国古典园林分析_彭一刚.pdf",
+        "source_document_id": "pdf:中国古典园林分析_彭一刚.pdf",
+        "reference_page": [
+          1
+        ],
+        "pdf_physical_page": [
+          10
+        ]
+      }
+    },
+    {
+      "uid": "05-00209",
+      "query": "乾隆皇帝六下江南对北方皇家苑囿的发展产生了什么影响，承德避暑山庄中的金山亭、烟雨楼分别模仿了哪些江南名胜？",
+      "reference_answer": "乾隆在巡视中凡认为有可取之处无不竭力仿效，使北方皇家苑囿吸取了不少江南私家园林的处理手法。承德避暑山庄中的金山亭模仿镇江金山寺，烟雨楼模仿嘉兴烟雨楼。",
+      "category_code": "05",
+      "category_zh": "建筑设计理论与空间形态原理",
+      "category_en": "Architectural Design Theory and Spatial-Form Principles",
+      "meta_info": {
+        "file_name": "中国古典园林分析_彭一刚.pdf",
+        "source_document_id": "pdf:中国古典园林分析_彭一刚.pdf",
+        "reference_page": [
+          1
+        ],
+        "pdf_physical_page": [
+          10
+        ]
+      }
+    },
+    {
+      "uid": "05-00242",
+      "query": "承德离宫的正宫与松鹤斋建筑群是如何组织空间序列来与自然空间形成对比的？",
+      "reference_answer": "正宫与松鹤斋建筑群由许多进封闭的空间院落沿着两条相互平行的轴线串联成为空间序列，穿过这些院落至万壑松风建筑群或登上云山胜地楼，便可一览离宫的远山近水，使视野突然开阔。",
+      "category_code": "05",
+      "category_zh": "建筑设计理论与空间形态原理",
+      "category_en": "Architectural Design Theory and Spatial-Form Principles",
+      "meta_info": {
+        "file_name": "中国古典园林分析_彭一刚.pdf",
+        "source_document_id": "pdf:中国古典园林分析_彭一刚.pdf",
+        "reference_page": [
+          8
+        ],
+        "pdf_physical_page": [
+          30
+        ]
+      }
+    },
+    {
+      "uid": "05-00243",
+      "query": "《中国古典园林分析》如何借《文心雕龙·隐秀篇》和绘画中的意境说明“藏”的作用？",
+      "reference_answer": "刘勰在《隐秀篇》中指出：“隐也者，文外之重旨者也”，所谓重旨与复意，都包含有言词之外所耐人寻味的意趣，即“言有尽而意无穷”。绘画中则强调“意贵乎远，境贵乎深”的艺术境界。",
+      "category_code": "05",
+      "category_zh": "建筑设计理论与空间形态原理",
+      "category_en": "Architectural Design Theory and Spatial-Form Principles",
+      "meta_info": {
+        "file_name": "中国古典园林分析_彭一刚.pdf",
+        "source_document_id": "pdf:中国古典园林分析_彭一刚.pdf",
+        "reference_page": [
+          8
+        ],
+        "pdf_physical_page": [
+          30
+        ]
+      }
+    },
+    {
+      "uid": "05-00256",
+      "query": "据彭一刚的《中国古典园林分析》，为什么中国古典园林在格局上忌平直而求曲折？",
+      "reference_answer": "如同诗词用曲折丰富意境，游园时每一次转折都能展现新的景象，增加变化，使园林的意境更为幽深。",
+      "category_code": "05",
+      "category_zh": "建筑设计理论与空间形态原理",
+      "category_en": "Architectural Design Theory and Spatial-Form Principles",
+      "meta_info": {
+        "file_name": "中国古典园林分析_彭一刚.pdf",
+        "source_document_id": "pdf:中国古典园林分析_彭一刚.pdf",
+        "reference_page": [
+          11
+        ],
+        "pdf_physical_page": [
+          36
+        ]
+      }
+    },
+    {
+      "uid": "05-00262",
+      "query": "江南私家园林地处市井，地形起伏有限，造园家是如何通过人工方法来创造高低错落变化的？",
+      "reference_answer": "造园家以人工方法堆山叠石，使之“有高有凹，有曲有深，有峻而悬，有平而坦”，继而“培山接以廊房”，使“亭台突池沼而参差”，从而破除平板单调，使建筑物的外轮廓线具有起伏错落的节奏变化。",
+      "category_code": "05",
+      "category_zh": "建筑设计理论与空间形态原理",
+      "category_en": "Architectural Design Theory and Spatial-Form Principles",
+      "meta_info": {
+        "file_name": "中国古典园林分析_彭一刚.pdf",
+        "source_document_id": "pdf:中国古典园林分析_彭一刚.pdf",
+        "reference_page": [
+          12
+        ],
+        "pdf_physical_page": [
+          39
+        ]
+      }
+    },
+    {
+      "uid": "05-00264",
+      "query": "扬州小盘谷是如何在园内通过堆叠假山来创造高低错落效果的？",
+      "reference_answer": "小盘谷在园内适中部位堆叠假山，并建亭于其上，复以曲廊、云墙相连，从而破除了平板单调的感觉，使建筑物的外轮廓线具有起伏错落的节奏变化。",
+      "category_code": "05",
+      "category_zh": "建筑设计理论与空间形态原理",
+      "category_en": "Architectural Design Theory and Spatial-Form Principles",
+      "meta_info": {
+        "file_name": "中国古典园林分析_彭一刚.pdf",
+        "source_document_id": "pdf:中国古典园林分析_彭一刚.pdf",
+        "reference_page": [
+          12
+        ],
+        "pdf_physical_page": [
+          39
+        ]
+      }
+    },
+    {
+      "uid": "05-00273",
+      "query": "据《中国古典园林分析》，颐和园长廊西端是怎样结合借景、框景和对景的？",
+      "reference_answer": "长廊西端把西山、尤其是玉泉山的塔影引入园内，兼有借景和框景的效果。透过右侧圆洞门又能看到石丈亭院内的山石，使对景与前两种手法结合。",
+      "category_code": "05",
+      "category_zh": "建筑设计理论与空间形态原理",
+      "category_en": "Architectural Design Theory and Spatial-Form Principles",
+      "meta_info": {
+        "file_name": "中国古典园林分析_彭一刚.pdf",
+        "source_document_id": "pdf:中国古典园林分析_彭一刚.pdf",
+        "reference_page": [
+          14
+        ],
+        "pdf_physical_page": [
+          44
+        ]
+      }
+    },
+    {
+      "uid": "05-00311",
+      "query": "采用外向布局的建筑群具有什么特点，它通常给人什么样的感觉？",
+      "reference_answer": "采用外向布局的建筑群，由于建筑物均背向内而面朝外，具有离心、扩散等特性，这样的建筑群一般能给人以开敞的感觉。",
+      "category_code": "05",
+      "category_zh": "建筑设计理论与空间形态原理",
+      "category_en": "Architectural Design Theory and Spatial-Form Principles",
+      "meta_info": {
+        "file_name": "中国古典园林分析_彭一刚.pdf",
+        "source_document_id": "pdf:中国古典园林分析_彭一刚.pdf",
+        "reference_page": [
+          22
+        ],
+        "pdf_physical_page": [
+          75
+        ]
+      }
+    },
+    {
+      "uid": "05-00312",
+      "query": "为什么建造在凸起的山地或被水面包围的岛上的建筑群通常适合采用外向布局？",
+      "reference_answer": "山常使人感到阻塞，水则使人感到畅通，人们习惯于使建筑物背山而面水，当所有建筑都背山而面水时，从整体看来必然形成以离心或扩散为特点的外向格局。",
+      "category_code": "05",
+      "category_zh": "建筑设计理论与空间形态原理",
+      "category_en": "Architectural Design Theory and Spatial-Form Principles",
+      "meta_info": {
+        "file_name": "中国古典园林分析_彭一刚.pdf",
+        "source_document_id": "pdf:中国古典园林分析_彭一刚.pdf",
+        "reference_page": [
+          22
+        ],
+        "pdf_physical_page": [
+          75
+        ]
+      }
+    },
+    {
+      "uid": "05-00313",
+      "query": "北海琼华岛作为全园景观中心及制高点，其建筑布局采用了什么形式，如何形成离心、扩散感？",
+      "reference_answer": "琼华岛绝大部分建筑背山面水，以白塔为中心，环绕着岛的四周作辐射形式的布局，具有明显的离心、扩散感。",
+      "category_code": "05",
+      "category_zh": "建筑设计理论与空间形态原理",
+      "category_en": "Architectural Design Theory and Spatial-Form Principles",
+      "meta_info": {
+        "file_name": "中国古典园林分析_彭一刚.pdf",
+        "source_document_id": "pdf:中国古典园林分析_彭一刚.pdf",
+        "reference_page": [
+          22
+        ],
+        "pdf_physical_page": [
+          75
+        ]
+      }
+    },
+    {
+      "uid": "05-00316",
+      "query": "在大型皇家苑囿中，“景”的位置选择或建筑群本身的平面及体形组合受到什么视觉要求的制约？",
+      "reference_answer": "受到看与被看这两种视觉要求的制约，凡是被用作对景的对象或用作框景的景框，它们之间的制约关系就比较明显而严格；而一般的借景，其制约关系则不甚严格；尤其是摄取一般自然风景，其灵活性则更大。",
+      "category_code": "05",
+      "category_zh": "建筑设计理论与空间形态原理",
+      "category_en": "Architectural Design Theory and Spatial-Form Principles",
+      "meta_info": {
+        "file_name": "中国古典园林分析_彭一刚.pdf",
+        "source_document_id": "pdf:中国古典园林分析_彭一刚.pdf",
+        "reference_page": [
+          23
+        ],
+        "pdf_physical_page": [
+          79
+        ]
+      }
+    },
+    {
+      "uid": "05-00322",
+      "query": "拙政园分东、中、西三部分，哪一部分是全园的重点，在这一部分中又以哪里为最佳景区？",
+      "reference_answer": "中部为全园重点景区，在这一部分中，又以南轩及其以西的水景最佳，堪称重点中的重点。",
+      "category_code": "05",
+      "category_zh": "建筑设计理论与空间形态原理",
+      "category_en": "Architectural Design Theory and Spatial-Form Principles",
+      "meta_info": {
+        "file_name": "中国古典园林分析_彭一刚.pdf",
+        "source_document_id": "pdf:中国古典园林分析_彭一刚.pdf",
+        "reference_page": [
+          24
+        ],
+        "pdf_physical_page": [
+          83
+        ]
+      }
+    },
+    {
+      "uid": "05-00323",
+      "query": "远香堂虽属拙政园中最大厅堂，但从园林景观角度看，其周围景色与南轩以西相比如何？",
+      "reference_answer": "远香堂周围景色似不如南轩以西以水景为主题的景色更富变化，远香堂以东一带的景色也略嫌平淡。",
+      "category_code": "05",
+      "category_zh": "建筑设计理论与空间形态原理",
+      "category_en": "Architectural Design Theory and Spatial-Form Principles",
+      "meta_info": {
+        "file_name": "中国古典园林分析_彭一刚.pdf",
+        "source_document_id": "pdf:中国古典园林分析_彭一刚.pdf",
+        "reference_page": [
+          24
+        ],
+        "pdf_physical_page": [
+          83
+        ]
+      }
+    },
+    {
+      "uid": "05-00331",
+      "query": "扬州何园的入口部分空间是如何专门为烘托陪衬园内主要空间而设的？",
+      "reference_answer": "何园入口部分空间嵌入东西两个部分之间，本身虽不曲折狭长，但异常封闭，经由这样的空间进入园内（不论是西部或东部），必然由于小与大以及封闭与开敞的强烈对比，而使园内主要空间获得扩大感。",
+      "category_code": "05",
+      "category_zh": "建筑设计理论与空间形态原理",
+      "category_en": "Architectural Design Theory and Spatial-Form Principles",
+      "meta_info": {
+        "file_name": "中国古典园林分析_彭一刚.pdf",
+        "source_document_id": "pdf:中国古典园林分析_彭一刚.pdf",
+        "reference_page": [
+          26
+        ],
+        "pdf_physical_page": [
+          89
+        ]
+      }
+    },
+    {
+      "uid": "05-00336",
+      "query": "在园林设计中，藏与露是相辅相成的，藏少露多与藏多露少分别给人什么感受？",
+      "reference_answer": "藏少露多谓浅藏，可以增加空间层次感；藏多而露少谓深藏，可以给人以极其幽深莫测的感受。",
+      "category_code": "05",
+      "category_zh": "建筑设计理论与空间形态原理",
+      "category_en": "Architectural Design Theory and Spatial-Form Principles",
+      "meta_info": {
+        "file_name": "中国古典园林分析_彭一刚.pdf",
+        "source_document_id": "pdf:中国古典园林分析_彭一刚.pdf",
+        "reference_page": [
+          27
+        ],
+        "pdf_physical_page": [
+          97
+        ]
+      }
+    },
+    {
+      "uid": "05-00341",
+      "query": "绘画《六法》中“经营位置”一说，为什么强调必须有疏有密而不可平均对待？",
+      "reference_answer": "为求得气韵生动，位置经营上必须有疏有密，所谓“疏处可以走马，密处不使透风”所指的就是极强烈的疏密对比，可以产生忽张忽弛、忽开忽合的韵律节奏感。",
+      "category_code": "05",
+      "category_zh": "建筑设计理论与空间形态原理",
+      "category_en": "Architectural Design Theory and Spatial-Form Principles",
+      "meta_info": {
+        "file_name": "中国古典园林分析_彭一刚.pdf",
+        "source_document_id": "pdf:中国古典园林分析_彭一刚.pdf",
+        "reference_page": [
+          28
+        ],
+        "pdf_physical_page": [
+          100
+        ]
+      }
+    },
+    {
+      "uid": "05-00347",
+      "query": "苏州环秀山庄规模有限，但通过哪些要素的曲折处理使整个园显得格外幽邃？",
+      "reference_answer": "构成园的各种要素，特别是山石、水池、洞壑、路、桥等无不极尽曲折蜿蜒之能事，遂使整个园显得格外幽邃。",
+      "category_code": "05",
+      "category_zh": "建筑设计理论与空间形态原理",
+      "category_en": "Architectural Design Theory and Spatial-Form Principles",
+      "meta_info": {
+        "file_name": "中国古典园林分析_彭一刚.pdf",
+        "source_document_id": "pdf:中国古典园林分析_彭一刚.pdf",
+        "reference_page": [
+          29
+        ],
+        "pdf_physical_page": [
+          109
+        ]
+      }
+    },
+    {
+      "uid": "05-00371",
+      "query": "园林中利用曲廊转折形成的极小“哑叭院”在功能上有什么作用，在视觉上有什么效果？",
+      "reference_answer": "这种小院从功能上讲毫无意义，有的甚至不得其门而入，但从视觉方面讲却可使视线沿着廊的走向延伸至廊以外，有助于加强空间的深远感。",
+      "category_code": "05",
+      "category_zh": "建筑设计理论与空间形态原理",
+      "category_en": "Architectural Design Theory and Spatial-Form Principles",
+      "meta_info": {
+        "file_name": "中国古典园林分析_彭一刚.pdf",
+        "source_document_id": "pdf:中国古典园林分析_彭一刚.pdf",
+        "reference_page": [
+          35
+        ],
+        "pdf_physical_page": [
+          126
+        ]
+      }
+    },
+    {
+      "uid": "05-00374",
+      "query": "据《中国古典园林分析》的庭院图解，拙政园海棠春坞西北角的小院由什么围合？入园后向北时，这个小院怎样增强空间的深远感？",
+      "reference_answer": "小院由院墙与连廊围合。入园后向北，视线能从廊内一直延伸至小院，增强空间的深远感。",
+      "category_code": "05",
+      "category_zh": "建筑设计理论与空间形态原理",
+      "category_en": "Architectural Design Theory and Spatial-Form Principles",
+      "meta_info": {
+        "file_name": "中国古典园林分析_彭一刚.pdf",
+        "source_document_id": "pdf:中国古典园林分析_彭一刚.pdf",
+        "reference_page": [
+          35
+        ],
+        "pdf_physical_page": [
+          126
+        ]
+      }
+    },
+    {
+      "uid": "05-00394",
+      "query": "沧浪亭与一般庭园不同，其主要景区是如何布置的，这创造了什么意境？",
+      "reference_answer": "沧浪亭的主要景区是围绕着以山林为核心而形成的空间院落，土山之上怪石林立，乔木参天，虽欠开朗，却深得山林野趣。",
+      "category_code": "05",
+      "category_zh": "建筑设计理论与空间形态原理",
+      "category_en": "Architectural Design Theory and Spatial-Form Principles",
+      "meta_info": {
+        "file_name": "中国古典园林分析_彭一刚.pdf",
+        "source_document_id": "pdf:中国古典园林分析_彭一刚.pdf",
+        "reference_page": [
+          39
+        ],
+        "pdf_physical_page": [
+          138
+        ]
+      }
+    }
+  ],
+  "source_documents": [
+    "pdf:中国古典园林分析_彭一刚.pdf"
+  ],
+  "pdf_bibliography": {
+    "中国古典园林分析_彭一刚.pdf": "[C34] 彭一刚. (1986). 中国古典园林分析. 中国建筑工业出版社."
+  }
+}

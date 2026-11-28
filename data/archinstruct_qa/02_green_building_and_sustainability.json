@@ -1,0 +1,4337 @@
+{
+  "category_code": "02",
+  "category_zh": "绿色建筑理论、技术与可持续评价体系",
+  "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+  "qa_count": 860,
+  "release_qa_count": 240,
+  "examples": [
+    {
+      "uid": "02-00212",
+      "query": "《绿色建筑设计与技术》介绍的奥伯林学院环保建筑中，曲面屋顶上的设备如何供能？另一部分屋面的绿化发挥什么作用？",
+      "reference_answer": "书中称，曲面屋顶的板状光伏设备供应约一半的用能，面板倾角可追踪太阳。另一部分屋顶以绿化覆盖，可减缓雨水排放流速，并起隔声和隔热作用。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "12946594_绿色建筑设计与技术.pdf",
+        "source_document_id": "pdf:12946594_绿色建筑设计与技术.pdf",
+        "reference_page": [
+          2
+        ],
+        "pdf_physical_page": [
+          24
+        ]
+      }
+    },
+    {
+      "uid": "02-00213",
+      "query": "2011年出版的《绿色建筑设计与技术》介绍了美国曾考虑组建的绿色建筑联合组织。书中列举的参与机构有哪些？该组织拟承担什么总体职责？",
+      "reference_answer": "书中列举了国家事务和预算管理局、能源部、环境保护局和国防部。拟议组织负责为绿色建筑发展提供战略指导，并研究相关政策的制定和实施。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "12946594_绿色建筑设计与技术.pdf",
+        "source_document_id": "pdf:12946594_绿色建筑设计与技术.pdf",
+        "reference_page": [
+          2
+        ],
+        "pdf_physical_page": [
+          24
+        ]
+      }
+    },
+    {
+      "uid": "02-00214",
+      "query": "2011年出版的《绿色建筑设计与技术》介绍澳大利亚商业办公楼的“绿色之星”评估工具时，指出它关注哪三个方面的效益平衡？",
+      "reference_answer": "关注环境、社会和经济三个方面的效益平衡。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "12946594_绿色建筑设计与技术.pdf",
+        "source_document_id": "pdf:12946594_绿色建筑设计与技术.pdf",
+        "reference_page": [
+          2
+        ],
+        "pdf_physical_page": [
+          24
+        ]
+      }
+    },
+    {
+      "uid": "02-00215",
+      "query": "据2011年出版的《绿色建筑设计与技术》，英国为推动高能效技术应用和绿色建筑研究采取了哪些措施？书中举例介绍的加的夫港未来屋有什么设计特点？",
+      "reference_answer": "英国通过政策和制度推动高能效技术用于新建建筑和既有建筑改造，并以规划和经济激励措施推动绿色建筑研究与改革。加的夫港未来屋使用环境友好型材料，能适应住户生活方式和环境的变化。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "12946594_绿色建筑设计与技术.pdf",
+        "source_document_id": "pdf:12946594_绿色建筑设计与技术.pdf",
+        "reference_page": [
+          2
+        ],
+        "pdf_physical_page": [
+          24
+        ]
+      }
+    },
+    {
+      "uid": "02-00216",
+      "query": "建筑的构筑形态与建筑材料之间存在怎样的关系？在人类初始阶段，这一关系如何体现？",
+      "reference_answer": "建筑的构筑形态包括材料的选择和其构筑的方式，它与特定的环境所能提供的建筑材料有着密切的关系。在人类的初始阶段，交通和技术手段尚不发达，祖先只能就地取材，最大限度地发挥自然资源的潜力，从而形成了特定地区的独特构筑体系。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "12946594_绿色建筑设计与技术.pdf",
+        "source_document_id": "pdf:12946594_绿色建筑设计与技术.pdf",
+        "reference_page": [
+          3
+        ],
+        "pdf_physical_page": [
+          39
+        ]
+      }
+    },
+    {
+      "uid": "02-00217",
+      "query": "传统民居的构筑技术在建筑材料选择上经历了怎样的发展过程？",
+      "reference_answer": "古人由最初直接选用天然材料如黏土、木材、石材、竹等，发展到后来增加了人工材料如瓦、石灰、金属等的利用。有了什么样的材料，必然有以有效地发挥材料的力学性能和防护功能相应的结构方法和形式，传统民居正是按当时对材料的认识和要求来取舍的，并根据一定的经济条件，尽量选用各种地方材料而创造出丰富多彩的构筑形态。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "12946594_绿色建筑设计与技术.pdf",
+        "source_document_id": "pdf:12946594_绿色建筑设计与技术.pdf",
+        "reference_page": [
+          3
+        ],
+        "pdf_physical_page": [
+          39
+        ]
+      }
+    },
+    {
+      "uid": "02-00218",
+      "query": "木构架承重体系为什么成为传统民居构筑形态的重要特征？它具有哪些优越性？",
+      "reference_answer": "木构架承重体系成为传统民居构筑形态的重要特征，一方面是由于木材的取材、运输、加工等都比较容易；另一方面木构架虽然仅有抬梁式、穿斗式和混合式等几种基本形式，但可根据基地特点做灵活的调节，对于复杂的地形地貌具有很大的灵活性和适应性。在当时的社会经济技术下，木构架体系具有很大优越性。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "12946594_绿色建筑设计与技术.pdf",
+        "source_document_id": "pdf:12946594_绿色建筑设计与技术.pdf",
+        "reference_page": [
+          3
+        ],
+        "pdf_physical_page": [
+          39
+        ]
+      }
+    },
+    {
+      "uid": "02-00219",
+      "query": "克里斯提·诺伯格·舒尔兹认为每个特定的场所具有什么特征？这种特征对建筑有何影响？",
+      "reference_answer": "克里斯提·诺伯格·舒尔兹认为每一个特定的场所都有一个特定的性格，就像它的灵魂一样，它统辖着一切，甚至造就了那里人们的性格。建筑也不例外地符合这个场所“永恒的环境秩序”。这种特定场所的内在性格潜移默化地影响着世代生活于这里的人们，并在他们头脑中形成了一个潜在的关于这个环境的整体“意象”，这也许就是人们最初的审美标准。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "12946594_绿色建筑设计与技术.pdf",
+        "source_document_id": "pdf:12946594_绿色建筑设计与技术.pdf",
+        "reference_page": [
+          3
+        ],
+        "pdf_physical_page": [
+          39
+        ]
+      }
+    },
+    {
+      "uid": "02-00220",
+      "query": "《绿色建筑设计与技术》结合南方民居举例时，提到哪种常用颜色？书中如何解释这种用色带来的感受？",
+      "reference_answer": "书中提到南方民居偏好白色，并认为这种用色能让人感觉凉爽。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "12946594_绿色建筑设计与技术.pdf",
+        "source_document_id": "pdf:12946594_绿色建筑设计与技术.pdf",
+        "reference_page": [
+          3
+        ],
+        "pdf_physical_page": [
+          39
+        ]
+      }
+    },
+    {
+      "uid": "02-00221",
+      "query": "工业革命前的城市设计具有哪些特点？",
+      "reference_answer": "工业革命前的城市发展缓慢，城市大都是按照一定的空间模式或地方传统设计出来的，物质空间的形式与功能构成是城市设计的主要内容。多数对现代城市有影响的城市空间形态都是建立在某种具有整体意义设计基础之上的，追求城市空间系统视觉形式上的壮观、华美与建筑风格上的特色是早期城市设计的重要内容。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "12946594_绿色建筑设计与技术.pdf",
+        "source_document_id": "pdf:12946594_绿色建筑设计与技术.pdf",
+        "reference_page": [
+          4
+        ],
+        "pdf_physical_page": [
+          45
+        ]
+      }
+    },
+    {
+      "uid": "02-00222",
+      "query": "19世纪末工业革命引发了哪些城市问题？此时城市规划关注的重点发生了怎样的转变？",
+      "reference_answer": "工业革命引发的区域人口向城市聚集的潮流，提高了城市人口密度，加剧了城市工人居住环境的恶化，人与人之间的关系开始变得冷漠，城市卫生状况变得很差，交通混乱且堵塞。此时城市规划关注的重点开始从城市发展的空间形态转向城市生活工作环境问题。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "12946594_绿色建筑设计与技术.pdf",
+        "source_document_id": "pdf:12946594_绿色建筑设计与技术.pdf",
+        "reference_page": [
+          4
+        ],
+        "pdf_physical_page": [
+          45
+        ]
+      }
+    },
+    {
+      "uid": "02-00226",
+      "query": "《绿色建筑设计与技术》第3.2.3.3节描述的冬冷夏热地区有哪些气候特点？针对该节讨论的情形，基地在东南和西北方向分别宜具备什么条件？",
+      "reference_answer": "书中描述为夏季较炎热干燥、冬季寒冷、全年温差显著。东南方向宜无大的地形起伏，以保证冬季日照和夏季通风。西北方向宜有高大地形或成片防护林，以防夏季高温和冬季寒流。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "12946594_绿色建筑设计与技术.pdf",
+        "source_document_id": "pdf:12946594_绿色建筑设计与技术.pdf",
+        "reference_page": [
+          5
+        ],
+        "pdf_physical_page": [
+          54
+        ]
+      }
+    },
+    {
+      "uid": "02-00227",
+      "query": "冬冷夏热地区宜采用怎样的城市结构模式？理想的街道网络方向应如何确定？",
+      "reference_answer": "该气候区宜采用一种由各类建筑类型组合排列的“夏天暴露分散、而冬天紧凑”的城市结构模式，安排不同长度和高度的建筑物使它们尽可能地面对夏季主导风向由南向北逐级递增布置。比较理想的街道网络方向是与主导风向成三十度至六十度，在我国东西走向的街道则更能满足上述要求。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "12946594_绿色建筑设计与技术.pdf",
+        "source_document_id": "pdf:12946594_绿色建筑设计与技术.pdf",
+        "reference_page": [
+          5
+        ],
+        "pdf_physical_page": [
+          54
+        ]
+      }
+    },
+    {
+      "uid": "02-00228",
+      "query": "徽州地区古镇渔梁、瞻淇等道路系统是如何布局的？这种布局有何作用？",
+      "reference_answer": "古镇渔梁、瞻淇等道路系统大都沿水系和山脉展开，有一条贯穿全村的主街与水系平行，且与村落的主朝向相垂直，村落的大多数生活性街道均与水系垂直。这种布局能很好地迎纳白天从河面吹来的习习凉风，而夜间则能接受从附近山坡上吹来的山谷风，从而能够缓减夏日无风的闷热酷暑。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "12946594_绿色建筑设计与技术.pdf",
+        "source_document_id": "pdf:12946594_绿色建筑设计与技术.pdf",
+        "reference_page": [
+          5
+        ],
+        "pdf_physical_page": [
+          54
+        ]
+      }
+    },
+    {
+      "uid": "02-00229",
+      "query": "寒冷地区城市设计的主要出发点是什么？城市结构形态应如何组织？",
+      "reference_answer": "寒冷地区城市设计主要以保护和改善城市生态环境，减少冬季热能损耗以及降低由于室外寒冷、降雪和刮风对人体造成的不适为设计的出发点。城市结构形态尽量集中紧凑，在确保建筑享有充分日照的前提下，合理提高建筑密度，这样有利于减少交通需求和节约能源。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "12946594_绿色建筑设计与技术.pdf",
+        "source_document_id": "pdf:12946594_绿色建筑设计与技术.pdf",
+        "reference_page": [
+          5
+        ],
+        "pdf_physical_page": [
+          54
+        ]
+      }
+    },
+    {
+      "uid": "02-00230",
+      "query": "加拿大为圣琼斯郡制定的“寒地城市设计导则”中包含了哪些适应气候的策略？",
+      "reference_answer": "该导则包含了一些适应气候的策略，如保持日照、防风、防雪处理等，并在街道、公园和开放空间、住宅和商业建筑以及停车场、绿化配置等方面提出设计导则以及适宜的色彩、材质和照明等方面的指导。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "12946594_绿色建筑设计与技术.pdf",
+        "source_document_id": "pdf:12946594_绿色建筑设计与技术.pdf",
+        "reference_page": [
+          5
+        ],
+        "pdf_physical_page": [
+          54
+        ]
+      }
+    },
+    {
+      "uid": "02-00232",
+      "query": "据《绿色建筑设计与技术》，生态城市规划案例如何组织机动车、步行和自行车交通？哪些路网做法有助于提高通行效率和控制空间尺度？",
+      "reference_answer": "将机动车交通与步行、自行车通道分开，社区内可用较密的步行和自行车道组织交通。一些案例采用小地块、密路网的街区布局。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "12946594_绿色建筑设计与技术.pdf",
+        "source_document_id": "pdf:12946594_绿色建筑设计与技术.pdf",
+        "reference_page": [
+          6
+        ],
+        "pdf_physical_page": [
+          66
+        ]
+      }
+    },
+    {
+      "uid": "02-00233",
+      "query": "绿色视角的绿地系统规划与传统绿地系统规划有何不同？",
+      "reference_answer": "传统的绿地系统规划只在面积和服务半径方面考虑，而绿色视角的规划则更关注整体性、系统性以及物种的本土性和多样性。一方面，绿地、水系、湿地、林地等开放空间被视为生态的培育和保护基础，设计中尽量避免过多的人工环境；另一方面，自然绿地的下垫层拥有较低的导热率和热容量，同时拥有良好的保水性，对缓解城市热岛效应有重要的作用。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "12946594_绿色建筑设计与技术.pdf",
+        "source_document_id": "pdf:12946594_绿色建筑设计与技术.pdf",
+        "reference_page": [
+          6
+        ],
+        "pdf_physical_page": [
+          66
+        ]
+      }
+    },
+    {
+      "uid": "02-00241",
+      "query": "据《绿色建筑设计与技术》，严寒地区确定建筑朝向时，除气候外还应考虑哪些场地和规划因素？书中如何评价南向？",
+      "reference_answer": "还应考虑当地地形地貌、城市道路系统、小区规划结构、建筑组群关系及用地条件。书中认为南向较为适宜，具体朝向应结合各项设计条件确定。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "12946594_绿色建筑设计与技术.pdf",
+        "source_document_id": "pdf:12946594_绿色建筑设计与技术.pdf",
+        "reference_page": [
+          8
+        ],
+        "pdf_physical_page": [
+          80
+        ]
+      }
+    },
+    {
+      "uid": "02-00242",
+      "query": "严寒地区确定建筑间距时应以什么为基础？",
+      "reference_answer": "根据严寒地区所处地理位置与气候状况，以及居住区规划实践表明：在严寒地区，只要满足日照要求，其他要求基本都能达到。因此，严寒地区确定建筑间距，应主要以满足日照要求为基础，综合考虑采光、通风、消防、管线埋设与空间环境等要求为原则。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "12946594_绿色建筑设计与技术.pdf",
+        "source_document_id": "pdf:12946594_绿色建筑设计与技术.pdf",
+        "reference_page": [
+          8
+        ],
+        "pdf_physical_page": [
+          80
+        ]
+      }
+    },
+    {
+      "uid": "02-00243",
+      "query": "为什么严寒地区建筑做好冬季防风非常重要？",
+      "reference_answer": "在严寒地区由于建筑布局不合理，往往会造成住区局部风速过大，不仅严重影响居民冬季的户外活动，同时也对建筑节能产生不利影响，增加建筑的冷风渗透，降低室内热环境质量。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "12946594_绿色建筑设计与技术.pdf",
+        "source_document_id": "pdf:12946594_绿色建筑设计与技术.pdf",
+        "reference_page": [
+          8
+        ],
+        "pdf_physical_page": [
+          80
+        ]
+      }
+    },
+    {
+      "uid": "02-00244",
+      "query": "据《绿色建筑设计与技术》，严寒地区为减轻冬季大风，建筑基地不宜选在哪些地形？为什么要避开隘口？",
+      "reference_answer": "基地不宜选在山顶、山脊，也应避开隘口。山顶和山脊风速往往较大，气流在隘口集中、加速，容易形成风口。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "12946594_绿色建筑设计与技术.pdf",
+        "source_document_id": "pdf:12946594_绿色建筑设计与技术.pdf",
+        "reference_page": [
+          8
+        ],
+        "pdf_physical_page": [
+          80
+        ]
+      }
+    },
+    {
+      "uid": "02-00246",
+      "query": "按《绿色建筑设计与技术》续表4.5，Ⅱ区、ⅥC区和ⅦD区的建筑分别有哪些气密性要求？各区施工应注意哪些气候特点？",
+      "reference_answer": "Ⅱ区应加强冬季密闭性并兼顾夏季通风，施工应考虑冬季寒冷期长、夏季多暴雨。ⅥC区应加强冬季密闭性，施工应注意冬季严寒。ⅦD区也应加强冬季密闭性，施工应注意冬季低温、干燥多风沙和温差大。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "12946594_绿色建筑设计与技术.pdf",
+        "source_document_id": "pdf:12946594_绿色建筑设计与技术.pdf",
+        "reference_page": [
+          9
+        ],
+        "pdf_physical_page": [
+          89
+        ]
+      }
+    },
+    {
+      "uid": "02-00247",
+      "query": "围护结构节能设计的关键指标包括哪些？",
+      "reference_answer": "围护结构节能设计的关键指标包括建筑体形系数、窗墙面积比、围护结构热工性能、外窗气密性、屋顶透明部分面积比等。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "12946594_绿色建筑设计与技术.pdf",
+        "source_document_id": "pdf:12946594_绿色建筑设计与技术.pdf",
+        "reference_page": [
+          9
+        ],
+        "pdf_physical_page": [
+          89
+        ]
+      }
+    },
+    {
+      "uid": "02-00248",
+      "query": "据2011年出版的《绿色建筑设计与技术》，寒冷地区绿色建筑的围护结构节能表现达到高于国家和地方标准的水平时，书中建议用什么方法计算节能率，以判定是否能达到其引用的《绿色建筑评价标准》优选项要求？",
+      "reference_answer": "利用软件模拟分析计算节能率，再据此判断能否达到书中所引用版本的优选项要求。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "12946594_绿色建筑设计与技术.pdf",
+        "source_document_id": "pdf:12946594_绿色建筑设计与技术.pdf",
+        "reference_page": [
+          9
+        ],
+        "pdf_physical_page": [
+          89
+        ]
+      }
+    },
+    {
+      "uid": "02-00249",
+      "query": "寒冷地区绿色建筑设计时应综合考虑哪些因素？",
+      "reference_answer": "寒冷地区绿色建筑设计时应综合考虑场地内外建筑日照、自然通风与噪声要求等方面，在设计中仅仅孤立地考虑形体因素本身是不够的，需要与其他因素综合考虑，才有可能处理好节能、省地、节材等问题。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "12946594_绿色建筑设计与技术.pdf",
+        "source_document_id": "pdf:12946594_绿色建筑设计与技术.pdf",
+        "reference_page": [
+          9
+        ],
+        "pdf_physical_page": [
+          89
+        ]
+      }
+    },
+    {
+      "uid": "02-00252",
+      "query": "《绿色建筑设计与技术》介绍的夏热冬暖地区，夏季一般从几月持续到几月？书中怎样描述该区的气温较差和夏季降雨？",
+      "reference_answer": "夏季一般从4月持续到10月。气温年较差和日较差均小，雨量丰沛，热带风暴和台风较多。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "12946594_绿色建筑设计与技术.pdf",
+        "source_document_id": "pdf:12946594_绿色建筑设计与技术.pdf",
+        "reference_page": [
+          10
+        ],
+        "pdf_physical_page": [
+          102
+        ]
+      }
+    },
+    {
+      "uid": "02-00257",
+      "query": "绿色建筑设计应在什么时候引入绿色建筑理念？对增量成本有何影响？",
+      "reference_answer": "绿色建筑设计应尽早引入绿色建筑理念并在全过程进行贯彻。研究表明，越是在项目前期，如规划、方案阶段考虑绿色建筑的策略，带来的增量成本就越低。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "12946594_绿色建筑设计与技术.pdf",
+        "source_document_id": "pdf:12946594_绿色建筑设计与技术.pdf",
+        "reference_page": [
+          11
+        ],
+        "pdf_physical_page": [
+          107
+        ]
+      }
+    },
+    {
+      "uid": "02-00258",
+      "query": "在被动技术策略中，建筑总体布局应关注哪些方面？",
+      "reference_answer": "被动技术首先关注的是建筑选址及空间布局。在规划设计中应注意太阳辐射，在夏季及过渡季节充分有效利用自然通风，适当考虑冬季防止冷风渗透。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "12946594_绿色建筑设计与技术.pdf",
+        "source_document_id": "pdf:12946594_绿色建筑设计与技术.pdf",
+        "reference_page": [
+          11
+        ],
+        "pdf_physical_page": [
+          107
+        ]
+      }
+    },
+    {
+      "uid": "02-00259",
+      "query": "不同地区的建筑最佳朝向是否一致？广州建筑的最佳朝向是什么？",
+      "reference_answer": "不同地区的建筑最佳朝向不完全一致。广州建筑的最佳朝向是东南向。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "12946594_绿色建筑设计与技术.pdf",
+        "source_document_id": "pdf:12946594_绿色建筑设计与技术.pdf",
+        "reference_page": [
+          11
+        ],
+        "pdf_physical_page": [
+          107
+        ]
+      }
+    },
+    {
+      "uid": "02-00260",
+      "query": "在夏热冬暖地区的湿热气候下，建筑外围护结构的设计应体现什么特点？",
+      "reference_answer": "建筑的外围护结构显然有别于温带气候的“密闭表皮”的设计方法，建筑立面通过适当的开口获取自然通风，并结合合理的遮阳设计躲避强烈的日照，同时能有效防止雨水进入室内。这种建筑的外围护结构更像是一层可以呼吸、自我调节的生物表皮。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "12946594_绿色建筑设计与技术.pdf",
+        "source_document_id": "pdf:12946594_绿色建筑设计与技术.pdf",
+        "reference_page": [
+          11
+        ],
+        "pdf_physical_page": [
+          107
+        ]
+      }
+    },
+    {
+      "uid": "02-00261",
+      "query": "太阳能利用与建筑的理想结合方式是什么？集热器与储热器应如何放置？",
+      "reference_answer": "太阳能利用与建筑的理想结合方式应该是集热器与储热器分体放置，集热器应视为建筑的一部分，嵌入建筑结构中，与建筑融为一体。储热器应置于相对隐蔽的室内阁楼、楼梯间或地下室内。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "12946594_绿色建筑设计与技术.pdf",
+        "source_document_id": "pdf:12946594_绿色建筑设计与技术.pdf",
+        "reference_page": [
+          12
+        ],
+        "pdf_physical_page": [
+          116
+        ]
+      }
+    },
+    {
+      "uid": "02-00262",
+      "query": "在温和地区，太阳能通风技术在夏季和冬季分别可以起到什么作用？",
+      "reference_answer": "在夏季，通过太阳能通风将室外凉爽的空气引入室内可以降温除湿；在冬季，中午和下午温度较高时，利用太阳能通风将室外温暖的空气引入室内，可以起到供暖的作用，同时由于有了新鲜空气的输入改善了冬季为了保温而开窗少、室内空气品质差的问题。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "12946594_绿色建筑设计与技术.pdf",
+        "source_document_id": "pdf:12946594_绿色建筑设计与技术.pdf",
+        "reference_page": [
+          12
+        ],
+        "pdf_physical_page": [
+          116
+        ]
+      }
+    },
+    {
+      "uid": "02-00263",
+      "query": "太阳能热压通风是如何形成的？",
+      "reference_answer": "利用建筑的各种形式和构件作为太阳能集热构件，吸收太阳辐射热量，让室内空气在高度方向上产生不均匀的温度场造成热压，形成自然通风。这种利用太阳辐射热形成的自然通风就是太阳能热压通风。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "12946594_绿色建筑设计与技术.pdf",
+        "source_document_id": "pdf:12946594_绿色建筑设计与技术.pdf",
+        "reference_page": [
+          12
+        ],
+        "pdf_physical_page": [
+          116
+        ]
+      }
+    },
+    {
+      "uid": "02-00264",
+      "query": "在屋顶铺设具有吸热特性的遮阳，如何实现太阳能通风？",
+      "reference_answer": "遮阳吸热后将热量传给屋顶使建筑上部的空气受热上升，此时在屋顶处开口则受热的空气将从孔口处排走；同时在建筑的底部开口，将会有室外空气不断进入补充被排走的室内空气，从而形成自然通风。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "12946594_绿色建筑设计与技术.pdf",
+        "source_document_id": "pdf:12946594_绿色建筑设计与技术.pdf",
+        "reference_page": [
+          12
+        ],
+        "pdf_physical_page": [
+          116
+        ]
+      }
+    },
+    {
+      "uid": "02-00266",
+      "query": "居住建筑的窗墙比应以什么为确定原则？建筑窗墙比不宜超过什么规定？",
+      "reference_answer": "居住建筑的窗墙比应以基本满足室内采光要求为确定原则。建筑窗墙比不宜超过规范规定值。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "12946594_绿色建筑设计与技术.pdf",
+        "source_document_id": "pdf:12946594_绿色建筑设计与技术.pdf",
+        "reference_page": [
+          13
+        ],
+        "pdf_physical_page": [
+          124
+        ]
+      }
+    },
+    {
+      "uid": "02-00268",
+      "query": "按《绿色建筑设计与技术》对屋面节能技术的说明，屋面保温和屋面隔热分别可采用哪些形式？",
+      "reference_answer": "屋面保温可用板材、块材或整体现喷聚氨酯保温层。屋面隔热可采用架空、蓄水或种植隔热层。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "12946594_绿色建筑设计与技术.pdf",
+        "source_document_id": "pdf:12946594_绿色建筑设计与技术.pdf",
+        "reference_page": [
+          13
+        ],
+        "pdf_physical_page": [
+          124
+        ]
+      }
+    },
+    {
+      "uid": "02-00269",
+      "query": "对于底面接触室外空气的架空或外挑楼板，宜采用什么保温系统？接触土壤的房屋地面是否需要保温？",
+      "reference_answer": "底面接触室外空气的架空或外挑楼板宜采用外保温系统。接触土壤的房屋地面，也要做保温。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "12946594_绿色建筑设计与技术.pdf",
+        "source_document_id": "pdf:12946594_绿色建筑设计与技术.pdf",
+        "reference_page": [
+          13
+        ],
+        "pdf_physical_page": [
+          124
+        ]
+      }
+    },
+    {
+      "uid": "02-00270",
+      "query": "设备管线与结构体的分离技术（SI技术）的优点是什么？",
+      "reference_answer": "住宅结构墙体与设备管线的使用寿命不同，结构主体部分的使用年限是五十年以上，管道设备的寿命一般在十至三十年。精装修住宅能够实现在不损伤结构墙体的前提下进行内装修施工，即结构墙与设备管线的分离技术。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "12946594_绿色建筑设计与技术.pdf",
+        "source_document_id": "pdf:12946594_绿色建筑设计与技术.pdf",
+        "reference_page": [
+          13
+        ],
+        "pdf_physical_page": [
+          124
+        ]
+      }
+    },
+    {
+      "uid": "02-00271",
+      "query": "《绿色建筑设计与技术》认为，土建和装修一体化设计与施工，在预留预埋和使用装修面层材料方面分别有什么好处？",
+      "reference_answer": "预先安排孔洞和固定件，装修时可少凿构件，保护结构并减少噪声和垃圾。设计时可按面层材料的尺寸安排构件尺度，减少边角裁切和材料浪费。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "12946594_绿色建筑设计与技术.pdf",
+        "source_document_id": "pdf:12946594_绿色建筑设计与技术.pdf",
+        "reference_page": [
+          14
+        ],
+        "pdf_physical_page": [
+          137
+        ]
+      }
+    },
+    {
+      "uid": "02-00272",
+      "query": "工业化集成式装修技术是指什么？具有哪些优点？",
+      "reference_answer": "工业化集成式装修技术是指装修部品由工厂批量生产，成套供应，现场组装，具有省时、省工、省材和保证质量的优点。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "12946594_绿色建筑设计与技术.pdf",
+        "source_document_id": "pdf:12946594_绿色建筑设计与技术.pdf",
+        "reference_page": [
+          14
+        ],
+        "pdf_physical_page": [
+          137
+        ]
+      }
+    },
+    {
+      "uid": "02-00273",
+      "query": "工业化集成式装修要做到哪些方面的集成？",
+      "reference_answer": "工业化集成式装修要做到材料（地面、墙面、顶棚、管线等）的集成和部品（厨房、卫生间、隔断隔墙、木制品等）的集成。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "12946594_绿色建筑设计与技术.pdf",
+        "source_document_id": "pdf:12946594_绿色建筑设计与技术.pdf",
+        "reference_page": [
+          14
+        ],
+        "pdf_physical_page": [
+          137
+        ]
+      }
+    },
+    {
+      "uid": "02-00275",
+      "query": "《绿色建筑设计与技术》的绿色建造技术表中，粗直径钢筋直螺纹机械连接包括哪两种方式？接头可达到哪两级要求？",
+      "reference_answer": "包括镦粗直螺纹和滚轧直螺纹两种方式。接头可达到行业标准Ⅰ、Ⅱ级的要求。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "12946594_绿色建筑设计与技术.pdf",
+        "source_document_id": "pdf:12946594_绿色建筑设计与技术.pdf",
+        "reference_page": [
+          14
+        ],
+        "pdf_physical_page": [
+          137
+        ]
+      }
+    },
+    {
+      "uid": "02-00276",
+      "query": "重质墙体如何提高建筑室内的热稳定性？热惰性指标D是如何计算的？",
+      "reference_answer": "热惰性指标D等于R乘以S，其中R为热阻值，与材料的厚度和导热系数有关，S为材料的蓄热系数。容重大、越密实的材料蓄热系数越大，如夯土、钢筋混凝土、砂浆等，而保温材料的蓄热系数较低。厚混凝土、砖甚至夯土墙体和楼板的热惰性较高，可以提高室内空间的热稳定性。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "12946594_绿色建筑设计与技术.pdf",
+        "source_document_id": "pdf:12946594_绿色建筑设计与技术.pdf",
+        "reference_page": [
+          15
+        ],
+        "pdf_physical_page": [
+          164
+        ]
+      }
+    },
+    {
+      "uid": "02-00277",
+      "query": "据《绿色建筑设计与技术》，布列根茨美术馆的无梁混凝土楼板由什么构件支承？板厚达到多少？",
+      "reference_answer": "由三片厚混凝土墙支承整块无梁混凝土楼板，板厚达70 cm。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "12946594_绿色建筑设计与技术.pdf",
+        "source_document_id": "pdf:12946594_绿色建筑设计与技术.pdf",
+        "reference_page": [
+          15
+        ],
+        "pdf_physical_page": [
+          164
+        ]
+      }
+    },
+    {
+      "uid": "02-00278",
+      "query": "许多历史建筑墙体设计得相当厚重，这些旧建筑在改造再利用时通常会如何处理外围护结构？为什么？",
+      "reference_answer": "许多历史建筑墙体虽然陈旧，但是热工性能却仍然是优秀的。因此在旧建筑改造再利用的项目中，往往会保留建筑的外围护结构，而只对内部空间进行重新设计。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "12946594_绿色建筑设计与技术.pdf",
+        "source_document_id": "pdf:12946594_绿色建筑设计与技术.pdf",
+        "reference_page": [
+          15
+        ],
+        "pdf_physical_page": [
+          164
+        ]
+      }
+    },
+    {
+      "uid": "02-00279",
+      "query": "《绿色建筑设计与技术》所述杜伊斯堡库珀斯穆勒博物馆改造保留了什么围护构件？如何获得所需的大空间？",
+      "reference_answer": "保留原工业建筑厚重的外墙，拆除内部部分楼板和墙体，以满足大空间的使用要求。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "12946594_绿色建筑设计与技术.pdf",
+        "source_document_id": "pdf:12946594_绿色建筑设计与技术.pdf",
+        "reference_page": [
+          15
+        ],
+        "pdf_physical_page": [
+          164
+        ]
+      }
+    },
+    {
+      "uid": "02-00281",
+      "query": "采用较大玻璃面积外墙设计时，需要采取哪些措施才能同时达到室内舒适环境和节能要求？",
+      "reference_answer": "采用较大玻璃面积外墙设计，同时达到室内舒适环境和节能要求，需要采用高性能保温隔热玻璃、遮阳和其他空调技术设施，需要较大投资支持。如果不能做到这一点就必须严格控制窗墙比。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "12946594_绿色建筑设计与技术.pdf",
+        "source_document_id": "pdf:12946594_绿色建筑设计与技术.pdf",
+        "reference_page": [
+          16
+        ],
+        "pdf_physical_page": [
+          181
+        ]
+      }
+    },
+    {
+      "uid": "02-00282",
+      "query": "《绿色建筑设计与技术》建议用哪些软件模拟酒店大堂、中庭餐饮区及会议空间的舒适度？列举了哪些模拟指标？",
+      "reference_answer": "书中建议用 FLUENT、STAR-CCM+ 等软件，模拟温度场、风速场、空气龄场和 PMV 场等，用于评价气流组织和室内空气品质。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "12946594_绿色建筑设计与技术.pdf",
+        "source_document_id": "pdf:12946594_绿色建筑设计与技术.pdf",
+        "reference_page": [
+          16
+        ],
+        "pdf_physical_page": [
+          181
+        ]
+      }
+    },
+    {
+      "uid": "02-00283",
+      "query": "《绿色建筑设计与技术》列举了哪些影响酒店空调系统能耗的主要设备和系统？书中列出的节能措施中，前三项是什么？",
+      "reference_answer": "主要有采暖锅炉、制冷机水泵、新风机和控制系统。前三项措施是优化和匹配冷热源系统，按建筑运行荷载搭配不同功率的制冷机组，以及采用变频水泵按冷热负荷调节送水量。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "12946594_绿色建筑设计与技术.pdf",
+        "source_document_id": "pdf:12946594_绿色建筑设计与技术.pdf",
+        "reference_page": [
+          16
+        ],
+        "pdf_physical_page": [
+          181
+        ]
+      }
+    },
+    {
+      "uid": "02-00287",
+      "query": "《绿色建筑设计与技术》用哪些医院案例说明综合医院布局的多样化？书中还举出了哪些护理单元形式？",
+      "reference_answer": "佛山市第一人民医院与大庆市人民医院结合高层集中式病房和低层网络型门诊医技，上海儿童医院尝试模块化布局，上海长征医院采用完全垂直集中式布局。护理单元有复廊式、三角形和组团式等。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "12946594_绿色建筑设计与技术.pdf",
+        "source_document_id": "pdf:12946594_绿色建筑设计与技术.pdf",
+        "reference_page": [
+          17
+        ],
+        "pdf_physical_page": [
+          186
+        ]
+      }
+    },
+    {
+      "uid": "02-00289",
+      "query": "北京中日友好医院建于哪一年？采用了怎样的布局模式？",
+      "reference_answer": "北京中日友好医院建于1984年，采用了多翼式的布局模式。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "12946594_绿色建筑设计与技术.pdf",
+        "source_document_id": "pdf:12946594_绿色建筑设计与技术.pdf",
+        "reference_page": [
+          17
+        ],
+        "pdf_physical_page": [
+          186
+        ]
+      }
+    },
+    {
+      "uid": "02-00291",
+      "query": "《绿色建筑设计与技术》在讨论陵墓类纪念建筑时，提出其形式和内容应突出什么功能，又应传达怎样的精神内涵？",
+      "reference_answer": "应突出陵墓的纪念功能，使建筑具有精神感召力，体现被纪念者的气魄。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "12946594_绿色建筑设计与技术.pdf",
+        "source_document_id": "pdf:12946594_绿色建筑设计与技术.pdf",
+        "reference_page": [
+          18
+        ],
+        "pdf_physical_page": [
+          201
+        ]
+      }
+    },
+    {
+      "uid": "02-00292",
+      "query": "南京雨花台革命烈士纪念碑所在场地的历史意义是什么？",
+      "reference_answer": "革命时期和国内革命战争年代，这里成了国民党反动势力残杀共产党人和革命人士的场地，先后有十余万革命者在此就义，他们的鲜血曾经染红了这块土地。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "12946594_绿色建筑设计与技术.pdf",
+        "source_document_id": "pdf:12946594_绿色建筑设计与技术.pdf",
+        "reference_page": [
+          18
+        ],
+        "pdf_physical_page": [
+          201
+        ]
+      }
+    },
+    {
+      "uid": "02-00293",
+      "query": "在雨花台纪念建筑群的设计构思上，首先考虑的是什么问题？",
+      "reference_answer": "在雨花台纪念建筑群的设计构思上，首先是考虑如何处理好建筑人造群体与环境组合，形成有序的空间程序，如何在这个序列中创造变化，形成空间程序是探索的课题。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "12946594_绿色建筑设计与技术.pdf",
+        "source_document_id": "pdf:12946594_绿色建筑设计与技术.pdf",
+        "reference_page": [
+          18
+        ],
+        "pdf_physical_page": [
+          201
+        ]
+      }
+    },
+    {
+      "uid": "02-00294",
+      "query": "据《绿色建筑设计与技术》，雨花台纪念建筑群怎样用轴线组织自然山丘与建筑群？书中列出的中轴线两端和全长是什么？",
+      "reference_answer": "以轴线串联自然山丘和建筑群，利用围合、半围合到开敞的空间变化形成序列。书中说明，从忠魂亭到北殉难处，中轴线长1000余米。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "12946594_绿色建筑设计与技术.pdf",
+        "source_document_id": "pdf:12946594_绿色建筑设计与技术.pdf",
+        "reference_page": [
+          18
+        ],
+        "pdf_physical_page": [
+          201
+        ]
+      }
+    },
+    {
+      "uid": "02-00295",
+      "query": "在雨花台革命烈士群的设计探讨研究中，如何运用传统历史形式的空间及其氛围？",
+      "reference_answer": "沿用传统历史形式的空间及其氛围，如中国古代建筑群体的轴线是依据一层层、一进进的空间组合形成的，它在序列上，有主从、有层次。建筑群体依照杨廷宝先生定下的带有传统特色的现代建筑形式，对传统建筑形式加以变化，以简洁的手法表达传统建筑精神。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "12946594_绿色建筑设计与技术.pdf",
+        "source_document_id": "pdf:12946594_绿色建筑设计与技术.pdf",
+        "reference_page": [
+          18
+        ],
+        "pdf_physical_page": [
+          201
+        ]
+      }
+    },
+    {
+      "uid": "02-00296",
+      "query": "体育建筑总平面规划中对环境噪声有哪些控制要求？",
+      "reference_answer": "总平面规划中需对环境噪声进行预测分析，保证环境噪声达到国家标准，对产生噪声的建筑物及对噪声敏感的建筑物合理布局，并采用适当的隔离或降噪措施，减少噪声干扰。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "12946594_绿色建筑设计与技术.pdf",
+        "source_document_id": "pdf:12946594_绿色建筑设计与技术.pdf",
+        "reference_page": [
+          19
+        ],
+        "pdf_physical_page": [
+          216
+        ]
+      }
+    },
+    {
+      "uid": "02-00297",
+      "query": "体育设施周边的城市交通应以什么为主？力争乘坐车辆进出体育设施的人员使用周边各种公共交通系统的比例达到多少？",
+      "reference_answer": "体育设施周边的城市交通应以发展公共交通系统为主，尽量减少对自备汽车的依赖，节约能耗，减少污染。力争保证乘坐车辆进出体育设施的人员使用周边各种公共交通系统的比例达到百分之六十。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "12946594_绿色建筑设计与技术.pdf",
+        "source_document_id": "pdf:12946594_绿色建筑设计与技术.pdf",
+        "reference_page": [
+          19
+        ],
+        "pdf_physical_page": [
+          216
+        ]
+      }
+    },
+    {
+      "uid": "02-00298",
+      "query": "体育设施用地内停车场应遵循什么原则？地面停车比例不宜超过总停车量的多少？",
+      "reference_answer": "体育设施用地内停车场应遵循节约土地资源的原则，结合实际情况，采取分散与集中、地上与地下相结合的方式设置。地面停车比例不宜超过总停车量的百分之三十。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "12946594_绿色建筑设计与技术.pdf",
+        "source_document_id": "pdf:12946594_绿色建筑设计与技术.pdf",
+        "reference_page": [
+          19
+        ],
+        "pdf_physical_page": [
+          216
+        ]
+      }
+    },
+    {
+      "uid": "02-00299",
+      "query": "在体育建筑规划建设中，对用地内原有绿地与树木应采取哪些保护措施？",
+      "reference_answer": "对用地内原有绿地与树木应保护和利用，尽量减少对场地及周边原有绿地的功能和形态的改变。对建设用地已有的名木及成材树木应尽量采取原地保护措施；无法原地保留的成材树木采用异地栽种的方式保护。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "12946594_绿色建筑设计与技术.pdf",
+        "source_document_id": "pdf:12946594_绿色建筑设计与技术.pdf",
+        "reference_page": [
+          19
+        ],
+        "pdf_physical_page": [
+          216
+        ]
+      }
+    },
+    {
+      "uid": "02-00300",
+      "query": "体育建筑应根据什么合理配置固定和活动坐席数目的比例？在基地为坡地时可采取哪些建筑布局形式？",
+      "reference_answer": "应根据场馆的实际情况，合理地配置固定和活动坐席数目的比例。在基地为坡地时，可充分利用现有地形地势，将看台顺地形布置，也可采用下沉式建筑布局或覆土的建筑形式，减小建筑规模，削减无效空间，并大大降低外围护结构能耗。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "12946594_绿色建筑设计与技术.pdf",
+        "source_document_id": "pdf:12946594_绿色建筑设计与技术.pdf",
+        "reference_page": [
+          19
+        ],
+        "pdf_physical_page": [
+          216
+        ]
+      }
+    },
+    {
+      "uid": "02-00301",
+      "query": "绿色建筑所追求的平衡是指什么？",
+      "reference_answer": "绿色建筑追求的是一种平衡，一方面希望消耗最少的能源和资源，给环境和生态带来的影响最小，同时又能够为使用者提供适度健康舒适的建筑环境。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "12946594_绿色建筑设计与技术.pdf",
+        "source_document_id": "pdf:12946594_绿色建筑设计与技术.pdf",
+        "reference_page": [
+          20
+        ],
+        "pdf_physical_page": [
+          227
+        ]
+      }
+    },
+    {
+      "uid": "02-00305",
+      "query": "《绿色建筑设计与技术》提出机场建筑总体规划的首要目标是什么？在建立生态策略时，该页列举了哪些关于周边环境、景观绿化和施工影响的要求？",
+      "reference_answer": "首要目标是环境友好与可持续发展。应与周边环境协调，完善景观和绿化规划，并在建设过程中减少对当地环境和居民的影响。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "12946594_绿色建筑设计与技术.pdf",
+        "source_document_id": "pdf:12946594_绿色建筑设计与技术.pdf",
+        "reference_page": [
+          20
+        ],
+        "pdf_physical_page": [
+          227
+        ]
+      }
+    },
+    {
+      "uid": "02-00307",
+      "query": "商业建筑的辅助空间应如何布置？其主要功能空间应布置在哪些朝向？",
+      "reference_answer": "商业建筑的辅助空间如库房、卫生间、设备间等，热舒适度要求低，可将它们安排在建筑的西面或西北面，作为室外环境与室内主要功能空间的热缓冲区，降低西晒与冬季冷风侵入对室内热舒适度的影响，同时应将采光良好的南向、东向留给主要功能空间。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "12946594_绿色建筑设计与技术.pdf",
+        "source_document_id": "pdf:12946594_绿色建筑设计与技术.pdf",
+        "reference_page": [
+          21
+        ],
+        "pdf_physical_page": [
+          243
+        ]
+      }
+    },
+    {
+      "uid": "02-00308",
+      "query": "据《绿色建筑设计与技术》，比较规整的商业建筑体形在节能上有什么好处？过分追求规整对商业氛围和室内空间利用各有什么影响？",
+      "reference_answer": "较小的体形系数能减少建筑与室外气候的接触，从而降低供冷和供暖能耗。过分规整容易使形体单调，削弱商业氛围，也可能使室内空间利用不合理、使用不便。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "12946594_绿色建筑设计与技术.pdf",
+        "source_document_id": "pdf:12946594_绿色建筑设计与技术.pdf",
+        "reference_page": [
+          21
+        ],
+        "pdf_physical_page": [
+          243
+        ]
+      }
+    },
+    {
+      "uid": "02-00309",
+      "query": "商业建筑中庭在夏季和冬季分别利用什么效应来调节室内环境？",
+      "reference_answer": "夏天，利用烟囱效应，将室内有害气体以及多余的热量进行集中，统一排出室外；冬天，利用温室效应将热量留在室内，提高室内的温度。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "12946594_绿色建筑设计与技术.pdf",
+        "source_document_id": "pdf:12946594_绿色建筑设计与技术.pdf",
+        "reference_page": [
+          21
+        ],
+        "pdf_physical_page": [
+          243
+        ]
+      }
+    },
+    {
+      "uid": "02-00312",
+      "query": "什么是墙体自保温体系？其特点是什么？",
+      "reference_answer": "墙体自保温体系是以混凝土空心砌块、蒸压砂加气混凝土、陶粒加气砌块等与保温隔热材料合为一体，能够起到自保温隔热作用。其特点是保温隔热材料填充在砌块的空心部分，使混凝土空心砌块具有保温隔热的功能。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "12946594_绿色建筑设计与技术.pdf",
+        "source_document_id": "pdf:12946594_绿色建筑设计与技术.pdf",
+        "reference_page": [
+          22
+        ],
+        "pdf_physical_page": [
+          255
+        ]
+      }
+    },
+    {
+      "uid": "02-00313",
+      "query": "对于外保温而言，哪些部位容易形成冷桥？应采取什么措施？",
+      "reference_answer": "飘窗、跃层平台、外窗周边墙面、女儿墙和外墙出挑部位等部位的“断桥”措施常被建筑师和施工单位所忽视，以上部位应采取相应的保温措施。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "12946594_绿色建筑设计与技术.pdf",
+        "source_document_id": "pdf:12946594_绿色建筑设计与技术.pdf",
+        "reference_page": [
+          22
+        ],
+        "pdf_physical_page": [
+          255
+        ]
+      }
+    },
+    {
+      "uid": "02-00314",
+      "query": "《绿色建筑设计与技术》引述的 GB 50189—2005 对非透明幕墙和透明幕墙分别采用哪类热工指标？",
+      "reference_answer": "非透明幕墙的传热系数应满足常规外墙的指标。透明幕墙按窗墙面积比，采用与外窗相同的传热系数和遮阳系数指标。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "12946594_绿色建筑设计与技术.pdf",
+        "source_document_id": "pdf:12946594_绿色建筑设计与技术.pdf",
+        "reference_page": [
+          22
+        ],
+        "pdf_physical_page": [
+          255
+        ]
+      }
+    },
+    {
+      "uid": "02-00317",
+      "query": "内遮阳因其什么优点而应用普遍？其隔热效果与外遮阳相比如何？",
+      "reference_answer": "内遮阳因其安装、使用和维护保养都十分方便而应用普遍。内遮阳的隔热效果不如外遮阳，因为内遮阳装置反射部分阳光、吸收部分阳光、透过部分阳光，吸收和透过的部分均变成了室内的冷负荷。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "12946594_绿色建筑设计与技术.pdf",
+        "source_document_id": "pdf:12946594_绿色建筑设计与技术.pdf",
+        "reference_page": [
+          23
+        ],
+        "pdf_physical_page": [
+          271
+        ]
+      }
+    },
+    {
+      "uid": "02-00318",
+      "query": "室内窗帘在实用功能上除了遮阳考虑外，还有哪些作用？",
+      "reference_answer": "室内窗帘不仅出于遮阳的考虑，而且还有私密性的需要，即遮挡外来视线。窗帘还是改善室内空间品质的重要手段之一。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "12946594_绿色建筑设计与技术.pdf",
+        "source_document_id": "pdf:12946594_绿色建筑设计与技术.pdf",
+        "reference_page": [
+          23
+        ],
+        "pdf_physical_page": [
+          271
+        ]
+      }
+    },
+    {
+      "uid": "02-00322",
+      "query": "建筑平面进深不宜过大，这对自然通风有何影响？一般情况下平面进深不超过楼层净高的多少倍可取得较好的通风效果？",
+      "reference_answer": "建筑平面进深不宜过大有利于穿堂风的形成。一般情况下平面进深不超过楼层净高的五倍，可取得较好的通风效果。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "12946594_绿色建筑设计与技术.pdf",
+        "source_document_id": "pdf:12946594_绿色建筑设计与技术.pdf",
+        "reference_page": [
+          24
+        ],
+        "pdf_physical_page": [
+          282
+        ]
+      }
+    },
+    {
+      "uid": "02-00326",
+      "query": "置换通风与传统的混合通风方式相比，具有哪些优势？",
+      "reference_answer": "置换通风可使室内工作区得到较高的空气品质、较高的热舒适性并具有较高的通风效率。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "12946594_绿色建筑设计与技术.pdf",
+        "source_document_id": "pdf:12946594_绿色建筑设计与技术.pdf",
+        "reference_page": [
+          25
+        ],
+        "pdf_physical_page": [
+          298
+        ]
+      }
+    },
+    {
+      "uid": "02-00327",
+      "query": "据《绿色建筑设计与技术》图6.80及相邻的气流说明，置换通风时工作区的空气温度在哪个方向分层？新风和受污染空气分别怎样流动？",
+      "reference_answer": "工作区空气温度在垂直方向分层。新风从地板或墙底部送入，沿地面扩散形成新风湖。热源产生的上升气流把热量和污浊空气带到上部，由顶部排风口排出。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "12946594_绿色建筑设计与技术.pdf",
+        "source_document_id": "pdf:12946594_绿色建筑设计与技术.pdf",
+        "reference_page": [
+          25
+        ],
+        "pdf_physical_page": [
+          298
+        ]
+      }
+    },
+    {
+      "uid": "02-00328",
+      "query": "置换通风送风温差设计偏小或偏大会带来什么问题？",
+      "reference_answer": "如果送风温差设计偏小，则会造成送风量偏大，送风散流装置的尺寸大小和数量增多，设备投资加大；如果送风温差过大，送风温度必然较低，人体头部与脚面之间温差偏大，使人产生冷感，降低人体热舒适性。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "12946594_绿色建筑设计与技术.pdf",
+        "source_document_id": "pdf:12946594_绿色建筑设计与技术.pdf",
+        "reference_page": [
+          25
+        ],
+        "pdf_physical_page": [
+          298
+        ]
+      }
+    },
+    {
+      "uid": "02-00333",
+      "query": "据《绿色建筑设计与技术》记载的墙角火试验，胶粉聚苯颗粒贴砌EPS板涂料系统的烧损面积为什么偏大？这套贴砌系统是否发生火焰蔓延？",
+      "reference_answer": "贴砌系统和EPS薄抹灰系统同时受试。薄抹灰系统发生轰然，使贴砌系统受到的火作用超过既定试验条件。书中记载贴砌系统未出现火焰蔓延。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "12946594_绿色建筑设计与技术.pdf",
+        "source_document_id": "pdf:12946594_绿色建筑设计与技术.pdf",
+        "reference_page": [
+          26
+        ],
+        "pdf_physical_page": [
+          312
+        ]
+      }
+    },
+    {
+      "uid": "02-00334",
+      "query": "幕墙系统中胶粉聚苯颗粒贴砌EPS板系统在试验中防火性能表现如何？",
+      "reference_answer": "幕墙系统中胶粉聚苯颗粒贴砌EPS板系统在试验过程中和试验结束后没有出现任何的燃烧现象，和岩棉系统防火性能表现相当。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "12946594_绿色建筑设计与技术.pdf",
+        "source_document_id": "pdf:12946594_绿色建筑设计与技术.pdf",
+        "reference_page": [
+          26
+        ],
+        "pdf_physical_page": [
+          312
+        ]
+      }
+    },
+    {
+      "uid": "02-00336",
+      "query": "照明系统的初始化成本费用包括哪些？",
+      "reference_answer": "照明系统的初始化成本费用包括光源的费用、灯具的费用和配电安装人工费用及安装配件费用。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "12946594_绿色建筑设计与技术.pdf",
+        "source_document_id": "pdf:12946594_绿色建筑设计与技术.pdf",
+        "reference_page": [
+          27
+        ],
+        "pdf_physical_page": [
+          333
+        ]
+      }
+    },
+    {
+      "uid": "02-00337",
+      "query": "全寿命周期成本不仅包括货币成本，还包括哪些成本？",
+      "reference_answer": "全寿命周期成本不仅包括货币成本，还包括环境成本和社会成本。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "12946594_绿色建筑设计与技术.pdf",
+        "source_document_id": "pdf:12946594_绿色建筑设计与技术.pdf",
+        "reference_page": [
+          27
+        ],
+        "pdf_physical_page": [
+          333
+        ]
+      }
+    },
+    {
+      "uid": "02-00338",
+      "query": "绿色照明系统寿命周期成本估价的目标可定义为哪三个方面？",
+      "reference_answer": "使得投资选择权能够被更有效的估价；考虑所有成本而不只是初始优化成本的影响；帮助整个照明系统和项目进行有效的管理。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "12946594_绿色建筑设计与技术.pdf",
+        "source_document_id": "pdf:12946594_绿色建筑设计与技术.pdf",
+        "reference_page": [
+          27
+        ],
+        "pdf_physical_page": [
+          333
+        ]
+      }
+    },
+    {
+      "uid": "02-00341",
+      "query": "被动式太阳能建筑最基本的工作原理是什么？其获取热量的过程称为什么？",
+      "reference_answer": "被动式太阳能建筑最基本的工作原理是温室效应。太阳光能通过玻璃并被室内空间的材料所吸收并向各个方向辐射热能，由于类似于玻璃的选择性媒介具有透过短波（太阳辐射热）而不透过长波红外线的特殊性能，这些材料再次辐射而产生的热能就不易通过玻璃扩散到外部，这种获取热量的过程称为温室效应。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "12946594_绿色建筑设计与技术.pdf",
+        "source_document_id": "pdf:12946594_绿色建筑设计与技术.pdf",
+        "reference_page": [
+          28
+        ],
+        "pdf_physical_page": [
+          341
+        ]
+      }
+    },
+    {
+      "uid": "02-00342",
+      "query": "被动式太阳能建筑成功的六点关键是什么？",
+      "reference_answer": "建筑物具有一个有效的绝热外壳；南向有足够数量的集热表面；室内布置尽可能多的贮热体；主要采暖房间紧靠集热表面和贮热体；室内组织合理的通风系统；有效的夜间致凉、蓄冷体系。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "12946594_绿色建筑设计与技术.pdf",
+        "source_document_id": "pdf:12946594_绿色建筑设计与技术.pdf",
+        "reference_page": [
+          28
+        ],
+        "pdf_physical_page": [
+          341
+        ]
+      }
+    },
+    {
+      "uid": "02-00344",
+      "query": "太阳能建筑的体形设计应如何避免产生自遮挡？南向立面不宜设阳台或尽量缩小阳台伸出宽度的原因是什么？",
+      "reference_answer": "应避免产生自遮挡，例如建筑物形体上的凸处在最冷月份对集热面的遮挡。在冬季寒冷而夏季温和的地区南向立面不宜设阳台或尽量缩小阳台的伸出宽度，因为南立面上的阳台在冬季很难完全不遮挡阳光，特别应避免凹阳台在太阳房中的使用。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "12946594_绿色建筑设计与技术.pdf",
+        "source_document_id": "pdf:12946594_绿色建筑设计与技术.pdf",
+        "reference_page": [
+          28
+        ],
+        "pdf_physical_page": [
+          341
+        ]
+      }
+    },
+    {
+      "uid": "02-00345",
+      "query": "据《绿色建筑设计与技术》，太阳能建筑的体形宜接近什么形状？对于书中采用自然调节措施的建筑，在层高一定时，进深不超过层高的多少倍可取得较满意的太阳能热利用效率？",
+      "reference_answer": "体形宜简洁，采用正方形或接近正方形。书中建议建筑进深不超过层高的2.5倍。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "12946594_绿色建筑设计与技术.pdf",
+        "source_document_id": "pdf:12946594_绿色建筑设计与技术.pdf",
+        "reference_page": [
+          28
+        ],
+        "pdf_physical_page": [
+          341
+        ]
+      }
+    },
+    {
+      "uid": "02-00346",
+      "query": "据《绿色建筑设计与技术》图8.56及相邻说明，无储能装置的并网式光伏发电系统主要由哪些设备组成？省去储能环节有什么好处？",
+      "reference_answer": "主要由光伏阵列、并网逆变器及相应辅助设备组成。省去储能环节可提高能量利用率，节省储能装置的成本。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "12946594_绿色建筑设计与技术.pdf",
+        "source_document_id": "pdf:12946594_绿色建筑设计与技术.pdf",
+        "reference_page": [
+          29
+        ],
+        "pdf_physical_page": [
+          361
+        ]
+      }
+    },
+    {
+      "uid": "02-00348",
+      "query": "在光伏发电系统中，防逆流装置的作用是什么？主要应用于什么场合？",
+      "reference_answer": "防逆流装置加装在系统与电网的连接点处，通过检测逆向电流调节光伏系统的发电功率，达到防止光伏系统的能量向电网逆流的目的。主要应用于隧道照明等负载功率比较稳定、白天也需要消耗电能的情况。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "12946594_绿色建筑设计与技术.pdf",
+        "source_document_id": "pdf:12946594_绿色建筑设计与技术.pdf",
+        "reference_page": [
+          29
+        ],
+        "pdf_physical_page": [
+          361
+        ]
+      }
+    },
+    {
+      "uid": "02-00349",
+      "query": "采用太阳追踪式支架的光伏电站相比固定式安装可以获得多少额外的能量？",
+      "reference_answer": "太阳追踪式支架运用计算机联动控制的方式，使每一块光伏组件每时每刻都得到当前光照条件下最大的发电量，这样可以使光伏电站得到比固定式安装多百分之十至百分之三十的能量。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "12946594_绿色建筑设计与技术.pdf",
+        "source_document_id": "pdf:12946594_绿色建筑设计与技术.pdf",
+        "reference_page": [
+          29
+        ],
+        "pdf_physical_page": [
+          361
+        ]
+      }
+    },
+    {
+      "uid": "02-00352",
+      "query": "高太阳辐照条件下，光伏系统附近高大物体存在可能带来什么安全隐患？",
+      "reference_answer": "光伏系统附近高大物体的存在将造成阴影投射，影响光伏系统的发电产出，并且对光伏组件的局部遮挡可能引起热斑效应，对光伏系统带来安全隐患。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "12946594_绿色建筑设计与技术.pdf",
+        "source_document_id": "pdf:12946594_绿色建筑设计与技术.pdf",
+        "reference_page": [
+          30
+        ],
+        "pdf_physical_page": [
+          375
+        ]
+      }
+    },
+    {
+      "uid": "02-00353",
+      "query": "落灰对光伏组件有何影响？无机灰尘和有机灰尘应如何清洗？",
+      "reference_answer": "落灰直接影响组件表面的透光能力。无机灰尘可直接用清水清洗去除，有机灰尘需要加入有机物清洗液进行去除。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "12946594_绿色建筑设计与技术.pdf",
+        "source_document_id": "pdf:12946594_绿色建筑设计与技术.pdf",
+        "reference_page": [
+          30
+        ],
+        "pdf_physical_page": [
+          375
+        ]
+      }
+    },
+    {
+      "uid": "02-00359",
+      "query": "《绿色建筑设计与技术》介绍北京净雅酒店的多媒体光伏幕墙时，提出光伏组件排布、玻璃透光和安装结构应满足什么要求？",
+      "reference_answer": "采用满足建筑造型的多种功率密度组件，并按设计随机排布。光伏玻璃须达到显示所需的透光率和适当的泛光效果。安装采用无边框驳接结构，光伏组件应有良好的密封性。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "12946594_绿色建筑设计与技术.pdf",
+        "source_document_id": "pdf:12946594_绿色建筑设计与技术.pdf",
+        "reference_page": [
+          31
+        ],
+        "pdf_physical_page": [
+          387
+        ]
+      }
+    },
+    {
+      "uid": "02-00360",
+      "query": "《绿色建筑设计与技术》介绍的北京净雅酒店多媒体光伏幕墙，采用了哪三种电池密度设计？光伏组件的接线盒装在什么位置？",
+      "reference_answer": "采用无太阳电池、低电池密度、高电池密度的设计。接线盒采用了在电池片背面的设计。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "12946594_绿色建筑设计与技术.pdf",
+        "source_document_id": "pdf:12946594_绿色建筑设计与技术.pdf",
+        "reference_page": [
+          31
+        ],
+        "pdf_physical_page": [
+          387
+        ]
+      }
+    },
+    {
+      "uid": "02-00367",
+      "query": "为什么开展农村生活污水处理设施建设非常重要？",
+      "reference_answer": "清洁水资源是人类生存和工农业生产不可或缺的资源。改革开放以来，农民生活质量快速提高，生活污水迅速增加，已难用做农肥，大量排入水体，造成发黑发臭、蚊蝇孳生、疾病传播。开展农村生活污水处理设施建设，是改善农村环境、保护农民身体健康的核心工程。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "12946594_绿色建筑设计与技术.pdf",
+        "source_document_id": "pdf:12946594_绿色建筑设计与技术.pdf",
+        "reference_page": [
+          33
+        ],
+        "pdf_physical_page": [
+          416
+        ]
+      }
+    },
+    {
+      "uid": "02-00368",
+      "query": "农村生活污水排放量和污染物浓度有什么变化特点？",
+      "reference_answer": "农村生活污水排放量和污染物浓度变化极大。平时外出务工人员多，居家人少，污水量少；逢年过节村民返乡时，排水量剧增，且由于杀鸡宰羊等，污水浓度成倍增长。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "12946594_绿色建筑设计与技术.pdf",
+        "source_document_id": "pdf:12946594_绿色建筑设计与技术.pdf",
+        "reference_page": [
+          33
+        ],
+        "pdf_physical_page": [
+          416
+        ]
+      }
+    },
+    {
+      "uid": "02-00369",
+      "query": "农村生活污水处理技术工艺应遵循哪些选用原则？",
+      "reference_answer": "力促完善排水规划和室内外收集管网建设与改造；坚持因地制宜，尽量利用地势和水体自净能力，设计为无动力和适应变化大的生活污水处理工艺；采用动力处理工艺，力争只用泵，不用曝气设备；尽量利用低洼荒废地，少占耕地，争取处理与利用相结合，化害为利。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "12946594_绿色建筑设计与技术.pdf",
+        "source_document_id": "pdf:12946594_绿色建筑设计与技术.pdf",
+        "reference_page": [
+          33
+        ],
+        "pdf_physical_page": [
+          416
+        ]
+      }
+    },
+    {
+      "uid": "02-00377",
+      "query": "高性能水泥是我国建材领域的原创技术，其作用是什么？",
+      "reference_answer": "可大幅度提高水泥基材料的性能，包括强度和耐久性，用较少的水泥熟料生产较大量的水泥，充分利用工业废渣的潜在胶凝性，使其在水泥混凝土的利用从单纯的增加产量为目的转化为既降低环境负荷又使之为高性能水泥中不可或缺的性能调节组分。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "12946594_绿色建筑设计与技术.pdf",
+        "source_document_id": "pdf:12946594_绿色建筑设计与技术.pdf",
+        "reference_page": [
+          35
+        ],
+        "pdf_physical_page": [
+          486
+        ]
+      }
+    },
+    {
+      "uid": "02-00382",
+      "query": "什么是逆向建模方法？与正向建模方法有何不同？",
+      "reference_answer": "逆向建模方法是数据驱动方法，即在输入变量和输出变量已知或经过测量后已知时，估计建筑系统的各项参数，建立建筑系统的数学描述。与正向建模方法不同，这种方法用已有的建筑能耗数据来建立模型。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "12946594_绿色建筑设计与技术.pdf",
+        "source_document_id": "pdf:12946594_绿色建筑设计与技术.pdf",
+        "reference_page": [
+          36
+        ],
+        "pdf_physical_page": [
+          507
+        ]
+      }
+    },
+    {
+      "uid": "02-00383",
+      "query": "建筑能耗模拟软件可分为哪五类？",
+      "reference_answer": "可分为简化能耗分析软件、逐时能耗模拟计算引擎、通用逐时能耗模拟软件、特殊用途逐时能耗模拟软件、网上逐时能耗模拟软件。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "12946594_绿色建筑设计与技术.pdf",
+        "source_document_id": "pdf:12946594_绿色建筑设计与技术.pdf",
+        "reference_page": [
+          36
+        ],
+        "pdf_physical_page": [
+          507
+        ]
+      }
+    },
+    {
+      "uid": "02-00384",
+      "query": "DOE-2由哪个机构开发？它采用什么方法计算建筑围护结构的热传递？",
+      "reference_answer": "DOE-2由美国劳伦斯·伯克利国家实验室开发。它采用传递函数法模拟计算建筑围护结构对室外空气的时变响应和内部负荷，通过围护结构的热传递所形成的逐时冷、热负荷采用反应系数法计算。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "12946594_绿色建筑设计与技术.pdf",
+        "source_document_id": "pdf:12946594_绿色建筑设计与技术.pdf",
+        "reference_page": [
+          36
+        ],
+        "pdf_physical_page": [
+          507
+        ]
+      }
+    },
+    {
+      "uid": "02-00386",
+      "query": "绿色建筑的耗能检测主要包括哪些内容？",
+      "reference_answer": "绿色建筑的耗能检测主要包括可再生能源检测、常规能源检测、建筑内各个耗能系统能耗量分项检测。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "12946594_绿色建筑设计与技术.pdf",
+        "source_document_id": "pdf:12946594_绿色建筑设计与技术.pdf",
+        "reference_page": [
+          37
+        ],
+        "pdf_physical_page": [
+          523
+        ]
+      }
+    },
+    {
+      "uid": "02-00389",
+      "query": "为了便于比较各种形式能源，对建筑能耗进行合理的评估，应采用什么方法？",
+      "reference_answer": "需采用统一的标准，将各种形式的能源乘以其能质系数，将其转换为电的形式，然后进行计算和比较分析。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "12946594_绿色建筑设计与技术.pdf",
+        "source_document_id": "pdf:12946594_绿色建筑设计与技术.pdf",
+        "reference_page": [
+          37
+        ],
+        "pdf_physical_page": [
+          523
+        ]
+      }
+    },
+    {
+      "uid": "02-00391",
+      "query": "光导管照明系统的结构主要分为哪三部分？",
+      "reference_answer": "光导管照明系统的结构主要分为三部分：一是采光部分，采光器由透明塑料注塑而成，表面有三角形全反射聚光棱；二是导光部分，一般是由三段导光管组合而成，导光管内壁为高反射材料；三是散光部分。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "12946594_绿色建筑设计与技术.pdf",
+        "source_document_id": "pdf:12946594_绿色建筑设计与技术.pdf",
+        "reference_page": [
+          38
+        ],
+        "pdf_physical_page": [
+          549
+        ]
+      }
+    },
+    {
+      "uid": "02-00396",
+      "query": "根据《绿色建筑设计与技术》对LEED 2009的介绍，单个评分项最低为几分？每个评级系统有多少基础分？",
+      "reference_answer": "单个评分项最低为1分，每个评级系统有100个基础分。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "12946594_绿色建筑设计与技术.pdf",
+        "source_document_id": "pdf:12946594_绿色建筑设计与技术.pdf",
+        "reference_page": [
+          39
+        ],
+        "pdf_physical_page": [
+          585
+        ]
+      }
+    },
+    {
+      "uid": "02-00397",
+      "query": "2009年LEED的评分权重过程包括哪三个步骤？",
+      "reference_answer": "通过一个参照建筑来评价十三项环境方面的影响；每一条建筑影响环境的相对重要性要体现出NIST权重体系的价值标准；量化建筑影响环境和人类健康的数据要用于分配在各项认证的分数中。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "12946594_绿色建筑设计与技术.pdf",
+        "source_document_id": "pdf:12946594_绿色建筑设计与技术.pdf",
+        "reference_page": [
+          39
+        ],
+        "pdf_physical_page": [
+          585
+        ]
+      }
+    },
+    {
+      "uid": "02-00398",
+      "query": "与以前版本的LEED评价系统相比，2009年版本的评分权重有什么重大变化？",
+      "reference_answer": "这种变化突出强调了降低能源消耗和温室效应的气体排放方面，而这些又与建造系统、交通运输、水和材料的内含能源以及在适合情况下的固体垃圾等相关联。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "12946594_绿色建筑设计与技术.pdf",
+        "source_document_id": "pdf:12946594_绿色建筑设计与技术.pdf",
+        "reference_page": [
+          39
+        ],
+        "pdf_physical_page": [
+          585
+        ]
+      }
+    },
+    {
+      "uid": "02-00399",
+      "query": "据《绿色建筑设计与技术》对 LEED 2009 的介绍，加拿大地域优先认证针对什么问题？项目满足什么前提后最多可获几分附加分？",
+      "reference_answer": "它针对项目所在地特有的环境问题。书中指出，项目先通过认证体系各条目的测试并取得40分以上的基础分，才可获得最多4分的附加分。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "12946594_绿色建筑设计与技术.pdf",
+        "source_document_id": "pdf:12946594_绿色建筑设计与技术.pdf",
+        "reference_page": [
+          39
+        ],
+        "pdf_physical_page": [
+          585
+        ]
+      }
+    },
+    {
+      "uid": "02-00400",
+      "query": "瑞士可持续建筑标准Minergie是哪一年制定的？它是由哪些部门共同支持和维护的？",
+      "reference_answer": "Minergie标准是1997年制定并得到不断优化的瑞士可持续建筑标准。它是由瑞士联邦政府、各州政府、商业和产业部门共同支持和维护，并在瑞士注册了商标的标准。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "12946594_绿色建筑设计与技术.pdf",
+        "source_document_id": "pdf:12946594_绿色建筑设计与技术.pdf",
+        "reference_page": [
+          39
+        ],
+        "pdf_physical_page": [
+          585
+        ]
+      }
+    },
+    {
+      "uid": "02-00401",
+      "query": "Behnisch赢得Genzyme中心项目是基于什么设计观点？其着力点是什么？",
+      "reference_answer": "Behnisch赢得该项目是基于“自内而外”的设计观点，着力于为员工创造一种积极向上的工作环境，内部空间设计体现着公司倾力合作的文化内涵。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "12946594_绿色建筑设计与技术.pdf",
+        "source_document_id": "pdf:12946594_绿色建筑设计与技术.pdf",
+        "reference_page": [
+          40
+        ],
+        "pdf_physical_page": [
+          597
+        ]
+      }
+    },
+    {
+      "uid": "02-00402",
+      "query": "《绿色建筑设计与技术》讨论信息时代的办公空间时，建议通过哪些空间和采光设计缓解员工长期伏案工作的影响？",
+      "reference_answer": "设置交流空间，方便长时间在电脑前工作的人休息和放松。设计应提供视线转换的机会，并有意识地引入自然光，营造舒缓的室内环境。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "12946594_绿色建筑设计与技术.pdf",
+        "source_document_id": "pdf:12946594_绿色建筑设计与技术.pdf",
+        "reference_page": [
+          40
+        ],
+        "pdf_physical_page": [
+          597
+        ]
+      }
+    },
+    {
+      "uid": "02-00403",
+      "query": "Genzyme中心的中庭设计有哪些功能？",
+      "reference_answer": "中庭由底层起形成宽阔的多层入口大厅，螺旋向上贯穿整个建筑的十二层空间。中庭对于每个在这里工作的人都是一个充满生机的空间，有花园、自然光增强系统，还有一个可以饱览查理河和波士顿城市风光的咖啡厅。中庭可以使在不同楼层和不同位置工作的人们彼此看到对方，促进交流。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "12946594_绿色建筑设计与技术.pdf",
+        "source_document_id": "pdf:12946594_绿色建筑设计与技术.pdf",
+        "reference_page": [
+          40
+        ],
+        "pdf_physical_page": [
+          597
+        ]
+      }
+    },
+    {
+      "uid": "02-00404",
+      "query": "Genzyme中心如何通过设计促进员工之间的交流？每个员工拥有的平均公共空间与典型美国办公楼相比如何？",
+      "reference_answer": "环绕中庭设计有很多用以交流合作的空间，中庭边设有楼梯连接不同的楼层，花园空间和顶层咖啡厅都是促进人们交往的好去处。每个员工拥有的平均公共空间远远高于典型美国办公楼的指标。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "12946594_绿色建筑设计与技术.pdf",
+        "source_document_id": "pdf:12946594_绿色建筑设计与技术.pdf",
+        "reference_page": [
+          40
+        ],
+        "pdf_physical_page": [
+          597
+        ]
+      }
+    },
+    {
+      "uid": "02-00413",
+      "query": "BedZED项目住宅部分在建筑南面设置阳光间有什么作用？",
+      "reference_answer": "冬天可有效吸收大量的太阳辐射热量来提高室内温度，夏季则打开窗户使其变成开敞式阳台，组织气流强化建筑散热。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "12946594_绿色建筑设计与技术.pdf",
+        "source_document_id": "pdf:12946594_绿色建筑设计与技术.pdf",
+        "reference_page": [
+          42
+        ],
+        "pdf_physical_page": [
+          632
+        ]
+      }
+    },
+    {
+      "uid": "02-00416",
+      "query": "《绿色建筑设计与技术》介绍 Hedebygade 社区改造时，场地收集的雨水用于哪些设施？为什么采用多样化的植物配置？",
+      "reference_answer": "收集的雨水用于环绕场地的小型水渠、水池和雕像。多样化的植物配置用来吸引多种鸟类和昆虫。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "12946594_绿色建筑设计与技术.pdf",
+        "source_document_id": "pdf:12946594_绿色建筑设计与技术.pdf",
+        "reference_page": [
+          43
+        ],
+        "pdf_physical_page": [
+          641
+        ]
+      }
+    },
+    {
+      "uid": "02-00417",
+      "query": "Hedebygade社区的“绿色厨房”计划有哪些特色？",
+      "reference_answer": "厨房使用环保、健康和天然材料的设备。其特色之一在于厨房的垂直种植架较好地利用了太阳能，并为住户提供栽种花草的空间。此外，每套公寓配有一个空气自然冷却的食物储存柜，街区公共用地开辟有专门的堆肥处。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "12946594_绿色建筑设计与技术.pdf",
+        "source_document_id": "pdf:12946594_绿色建筑设计与技术.pdf",
+        "reference_page": [
+          43
+        ],
+        "pdf_physical_page": [
+          641
+        ]
+      }
+    },
+    {
+      "uid": "02-00418",
+      "query": "《绿色建筑设计与技术》介绍的 Hedebygade 街区改造中，沿街立面保留了哪些修缮工作？新增玻璃单元体和外表皮可布置在哪一侧？",
+      "reference_answer": "沿街立面只对墙体和窗户进行修缮与保温处理。新增的玻璃单元体和外表皮限于朝向内院的立面。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "12946594_绿色建筑设计与技术.pdf",
+        "source_document_id": "pdf:12946594_绿色建筑设计与技术.pdf",
+        "reference_page": [
+          43
+        ],
+        "pdf_physical_page": [
+          641
+        ]
+      }
+    },
+    {
+      "uid": "02-00420",
+      "query": "“8 House”获得了哪一年什么奖项？它体现了什么现代居住理念？",
+      "reference_answer": "该建筑获得2010年斯堪的纳维亚绿色屋顶奖。它体现了21世纪现代居住理念的精华，服务设施的当地化是大规模高密度城市项目的开发要求，整个综合体宛如一个绿色生态村落。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "12946594_绿色建筑设计与技术.pdf",
+        "source_document_id": "pdf:12946594_绿色建筑设计与技术.pdf",
+        "reference_page": [
+          43
+        ],
+        "pdf_physical_page": [
+          641
+        ]
+      }
+    },
+    {
+      "uid": "02-00421",
+      "query": "CH2办公楼的设计如何体现绿色建筑全寿命周期设计理念？",
+      "reference_answer": "通过整合设计和系统思考将建筑在运营过程中的节能减排放在首位，在节能方面突出设备系统节能和可再生能源利用等方式，在减排上通过采用废水综合利用、回收再利用建筑办公废弃物和不采用臭氧层消耗物质的制冷剂等措施，减少建筑在使用运营过程中对环境的影响。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "12946594_绿色建筑设计与技术.pdf",
+        "source_document_id": "pdf:12946594_绿色建筑设计与技术.pdf",
+        "reference_page": [
+          44
+        ],
+        "pdf_physical_page": [
+          668
+        ]
+      }
+    },
+    {
+      "uid": "02-00422",
+      "query": "CH2办公楼采用了哪些外遮阳手段？",
+      "reference_answer": "采用了再生木材制作的活动百叶遮阳、垂直绿化遮阳等手段。北面的窗户每层楼的阳台上用特制花盆种植了绿色的攀援植物，形成垂直的空中花园。用再生木材制成的百叶窗覆盖着大楼的西面，能随太阳的位置自动转动。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "12946594_绿色建筑设计与技术.pdf",
+        "source_document_id": "pdf:12946594_绿色建筑设计与技术.pdf",
+        "reference_page": [
+          44
+        ],
+        "pdf_physical_page": [
+          668
+        ]
+      }
+    },
+    {
+      "uid": "02-00423",
+      "query": "CH2办公楼的屋顶燃气、热、电联产装置起到了什么作用？对办公室排出的热空气进行了怎样的处理？",
+      "reference_answer": "屋顶上的燃气、热、电联产装置用来发电和生产热量，满足了建筑百分之三十的用电需求。联产产生的热可用于建筑的空调设备系统或用来直接供热，或通过吸收式制冷机来降温。对办公室排出的热空气进行热回收，利用办公室排出的空气可加热或冷却要送的新风。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "12946594_绿色建筑设计与技术.pdf",
+        "source_document_id": "pdf:12946594_绿色建筑设计与技术.pdf",
+        "reference_page": [
+          44
+        ],
+        "pdf_physical_page": [
+          668
+        ]
+      }
+    },
+    {
+      "uid": "02-00425",
+      "query": "据《绿色建筑设计与技术》，CH2 办公楼的污水回用系统每天从下水道抽取多少万升废水？处理后的回用水在楼内用于哪些用途？",
+      "reference_answer": "每天抽取10万升废水。回用水在楼内用于植物浇灌、卫生间冲洗和楼宇循环冷却。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "12946594_绿色建筑设计与技术.pdf",
+        "source_document_id": "pdf:12946594_绿色建筑设计与技术.pdf",
+        "reference_page": [
+          44
+        ],
+        "pdf_physical_page": [
+          668
+        ]
+      }
+    },
+    {
+      "uid": "02-00642",
+      "query": "绿色建筑对耐久性有哪些具体要求？",
+      "reference_answer": "耐久性是指在正常运行维护和不需要进行大修的条件下，绿色建筑物的使用寿命满足一定的设计使用年限要求，如不发生严重的风化、老化、衰减、失真、腐蚀和锈蚀等。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "source_document_id": "pdf:绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "reference_page": [
+          1
+        ],
+        "pdf_physical_page": [
+          14
+        ]
+      }
+    },
+    {
+      "uid": "02-00644",
+      "query": "2008年北京奥运会国家会议中心击剑馆体现了绿色建筑的什么设计理念？奥运会后它如何改造？",
+      "reference_answer": "体现了绿色建筑耐久适用的设计理念和元素。奥运会后，它被改造为满足会议中心运营要求的国家会议中心。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "source_document_id": "pdf:绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "reference_page": [
+          1
+        ],
+        "pdf_physical_page": [
+          14
+        ]
+      }
+    },
+    {
+      "uid": "02-00645",
+      "query": "绿色建筑节约环保特征包括哪些方面的节约？",
+      "reference_answer": "包括用地、用能、用水、用材等的节约与环保，也包括时空资源等方面所体现的无形节约。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "source_document_id": "pdf:绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "reference_page": [
+          1
+        ],
+        "pdf_physical_page": [
+          14
+        ]
+      }
+    },
+    {
+      "uid": "02-00647",
+      "query": "《绿色建筑设计原理》在介绍20世纪90年代以来的绿色建筑评价体系时，列举了美国、日本、澳大利亚的哪三种体系？",
+      "reference_answer": "美国LEED、日本CASBEE和澳大利亚NABERS。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "source_document_id": "pdf:绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "reference_page": [
+          2
+        ],
+        "pdf_physical_page": [
+          22
+        ]
+      }
+    },
+    {
+      "uid": "02-00649",
+      "query": "据《绿色建筑设计原理》，《绿色建筑评价标准》GB/T 50378—2006 的发布日期和实施日期分别是什么？",
+      "reference_answer": "2006年3月7日发布，2006年6月1日起实施。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "source_document_id": "pdf:绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "reference_page": [
+          2
+        ],
+        "pdf_physical_page": [
+          22
+        ]
+      }
+    },
+    {
+      "uid": "02-00651",
+      "query": "由传统建筑向现代绿色建筑转化是一种怎样的过程？",
+      "reference_answer": "是一种辩证的否定，是对传统的既克服又保留，是对传统包含着肯定要素的否定。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "source_document_id": "pdf:绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "reference_page": [
+          3
+        ],
+        "pdf_physical_page": [
+          27
+        ]
+      }
+    },
+    {
+      "uid": "02-00652",
+      "query": "2007年建成的中国国家大剧院在造型上体现了什么？",
+      "reference_answer": "造型新颖和前卫，构思独特，给人以梦幻般的无尽联想，是传统和现代完美统一的杰作。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "source_document_id": "pdf:绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "reference_page": [
+          3
+        ],
+        "pdf_physical_page": [
+          27
+        ]
+      }
+    },
+    {
+      "uid": "02-00653",
+      "query": "《绿色建筑设计原理》如何说明白鹤梁水下博物馆对水下题刻及其所处环境关系的保护？",
+      "reference_answer": "在原址保护白鹤梁水下题刻，并保留题刻与原有环境的依存关系。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "source_document_id": "pdf:绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "reference_page": [
+          3
+        ],
+        "pdf_physical_page": [
+          27
+        ]
+      }
+    },
+    {
+      "uid": "02-00654",
+      "query": "正确认识和处理传统和现代的对立统一关系，实际上就是要坚持什么？",
+      "reference_answer": "要坚持批判地继承传统，努力开拓创新，与时俱进。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "source_document_id": "pdf:绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "reference_page": [
+          3
+        ],
+        "pdf_physical_page": [
+          27
+        ]
+      }
+    },
+    {
+      "uid": "02-00657",
+      "query": "我国发展现代意义上的绿色建筑是从什么工作开始的？其标志是什么？",
+      "reference_answer": "是从抓建筑节能工作开始的，以1986年颁布实行的《民用建筑节能设计标准（采暖居住建筑部分）》为标志。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "source_document_id": "pdf:绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "reference_page": [
+          4
+        ],
+        "pdf_physical_page": [
+          33
+        ]
+      }
+    },
+    {
+      "uid": "02-00658",
+      "query": "《绿色建筑设计原理》列举了哪些1986年至1995年间我国发布的、与绿色建筑要求有关的政策性文件、法律或技术标准？",
+      "reference_answer": "颁布了《民用建筑设计通则》、《中华人民共和国城市规划法》、《城市居住区规划设计规范》、《民用建筑节能设计标准（采暖居住建筑部分）》等。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "source_document_id": "pdf:绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "reference_page": [
+          4
+        ],
+        "pdf_physical_page": [
+          33
+        ]
+      }
+    },
+    {
+      "uid": "02-00661",
+      "query": "1996年香港在什么体系基础上制定了香港建筑环境评估法（HK-BEAM）？",
+      "reference_answer": "在英国“建筑研究所环境评估法”（BREEAM体系）的基础上制定了HK-BEAM体系。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "source_document_id": "pdf:绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "reference_page": [
+          5
+        ],
+        "pdf_physical_page": [
+          37
+        ]
+      }
+    },
+    {
+      "uid": "02-00665",
+      "query": "计划耗资约50亿港元建造的添马舰“门常开”香港特区政府新总部大楼，其HK-BEAM认证目标是什么？",
+      "reference_answer": "必须达到“建筑环境评估法”HK-BEAM体系中最高的白金级水准。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "source_document_id": "pdf:绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "reference_page": [
+          5
+        ],
+        "pdf_physical_page": [
+          37
+        ]
+      }
+    },
+    {
+      "uid": "02-00666",
+      "query": "绿色建筑评价体系对绿色建筑的开发建设起着什么作用？",
+      "reference_answer": "起着指引作用，决定了什么样的建筑才是绿色建筑，它应该满足哪些“绿色”的要求和指标。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "source_document_id": "pdf:绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "reference_page": [
+          6
+        ],
+        "pdf_physical_page": [
+          46
+        ]
+      }
+    },
+    {
+      "uid": "02-00667",
+      "query": "各国绿色建筑评价体系的共同特点有哪些？",
+      "reference_answer": "一是从本国国情出发，注重实际效应；二是内涵的不断充实，从早期的定性分析转变为定量分析，指标体系也逐步由单一的性能指标转变为包含经济、环境和技术的综合评价。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "source_document_id": "pdf:绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "reference_page": [
+          6
+        ],
+        "pdf_physical_page": [
+          46
+        ]
+      }
+    },
+    {
+      "uid": "02-00670",
+      "query": "据《绿色建筑设计原理》，“奥运绿色建筑标准及评估体系研究”课题通过验收后形成了哪些成果？",
+      "reference_answer": "形成了《绿色奥运建筑评估体系》《绿色奥运建筑实施指南》《奥运绿色建筑标准》等成果。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "source_document_id": "pdf:绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "reference_page": [
+          6
+        ],
+        "pdf_physical_page": [
+          46
+        ]
+      }
+    },
+    {
+      "uid": "02-00673",
+      "query": "《绿色建筑评价技术细则》是由哪些机构组织编写的？于哪一年公布？",
+      "reference_answer": "由建设部科技司委托，建设部科技发展促进中心和依柯尔绿色建筑研究中心组织编写，于2007年7月公布。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "source_document_id": "pdf:绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "reference_page": [
+          7
+        ],
+        "pdf_physical_page": [
+          49
+        ]
+      }
+    },
+    {
+      "uid": "02-00676",
+      "query": "HK-BEAM于哪一年诞生？",
+      "reference_answer": "1996年。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "source_document_id": "pdf:绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "reference_page": [
+          8
+        ],
+        "pdf_physical_page": [
+          51
+        ]
+      }
+    },
+    {
+      "uid": "02-00677",
+      "query": "HK-BEAM在1999年发布了哪些版本？",
+      "reference_answer": "1999年，“办公建筑物”版本经修订和升级后再次颁布，同时颁布了用于高层住宅类建筑物的“一部全新的评估办法”。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "source_document_id": "pdf:绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "reference_page": [
+          8
+        ],
+        "pdf_physical_page": [
+          51
+        ]
+      }
+    },
+    {
+      "uid": "02-00681",
+      "query": "美国绿色建筑委员会于哪一年起草了LEED绿色建筑分级评估体系？",
+      "reference_answer": "1995年。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "source_document_id": "pdf:绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "reference_page": [
+          9
+        ],
+        "pdf_physical_page": [
+          55
+        ]
+      }
+    },
+    {
+      "uid": "02-00682",
+      "query": "LEED1.0的试验性版本于哪一年正式推出？",
+      "reference_answer": "1998年。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "source_document_id": "pdf:绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "reference_page": [
+          9
+        ],
+        "pdf_physical_page": [
+          55
+        ]
+      }
+    },
+    {
+      "uid": "02-00683",
+      "query": "LEED V3主要从哪6个方面对建筑进行评估？",
+      "reference_answer": "可持续的场地设计、有效利用水资源、能源与环境、材料与资源、室内环境质量和革新设计。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "source_document_id": "pdf:绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "reference_page": [
+          9
+        ],
+        "pdf_physical_page": [
+          55
+        ]
+      }
+    },
+    {
+      "uid": "02-00684",
+      "query": "LEED认证等级由低到高分为哪4个等级？",
+      "reference_answer": "LEED认证通过、银奖认证、金奖认证、白金认证。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "source_document_id": "pdf:绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "reference_page": [
+          9
+        ],
+        "pdf_physical_page": [
+          55
+        ]
+      }
+    },
+    {
+      "uid": "02-00686",
+      "query": "BREEAM评估流程中，建议在什么阶段开始考虑BREEAM的评估条款？",
+      "reference_answer": "在设计开始的阶段。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "source_document_id": "pdf:绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "reference_page": [
+          10
+        ],
+        "pdf_physical_page": [
+          60
+        ]
+      }
+    },
+    {
+      "uid": "02-00688",
+      "query": "《绿色建筑设计原理》图3-3所示的 BREEAM 评估流程列出哪四个评价等级？各自标注多少分？",
+      "reference_answer": "通过为25分，良好为40分，优良为55分，优异为70分。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "source_document_id": "pdf:绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "reference_page": [
+          10
+        ],
+        "pdf_physical_page": [
+          60
+        ]
+      }
+    },
+    {
+      "uid": "02-00689",
+      "query": "有学者认为BREEAM体系在哪方面的评估和认证始终没有得到很好的推广？",
+      "reference_answer": "对现有建筑（Existing Building）的评估和认证。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "source_document_id": "pdf:绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "reference_page": [
+          10
+        ],
+        "pdf_physical_page": [
+          60
+        ]
+      }
+    },
+    {
+      "uid": "02-00690",
+      "query": "据《绿色建筑设计原理》对 BREEAM 评估流程的说明，用哪个得分经换算表求出建筑环境性能指数 EPI？",
+      "reference_answer": "用建筑核心性能分数 BPS 换算。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "source_document_id": "pdf:绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "reference_page": [
+          10
+        ],
+        "pdf_physical_page": [
+          60
+        ]
+      }
+    },
+    {
+      "uid": "02-00691",
+      "query": "NABERS的评价对象是什么？",
+      "reference_answer": "至少已投入使用澳大利亚1年以上的商业办公建筑、办公建筑租赁和住宅。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "source_document_id": "pdf:绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "reference_page": [
+          11
+        ],
+        "pdf_physical_page": [
+          65
+        ]
+      }
+    },
+    {
+      "uid": "02-00693",
+      "query": "《绿色建筑设计原理》在介绍 NABERS 时，列举了哪些办公建筑评价指标？",
+      "reference_answer": "列举了能源使用、水资源利用、废弃物处理、制冷剂造成的温室效应与臭氧层破坏、景观多样性、建筑材料、雨水利用及污染和室内环境质量。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "source_document_id": "pdf:绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "reference_page": [
+          11
+        ],
+        "pdf_physical_page": [
+          65
+        ]
+      }
+    },
+    {
+      "uid": "02-00694",
+      "query": "NABERS将使用者的反馈如何计入评价？",
+      "reference_answer": "将使用者的反馈综合计入得分，以期较为真实地反映建筑运营情况。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "source_document_id": "pdf:绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "reference_page": [
+          11
+        ],
+        "pdf_physical_page": [
+          65
+        ]
+      }
+    },
+    {
+      "uid": "02-00695",
+      "query": "GreenCalc+是由哪个基金会与哪些公司开发的？在什么部门的支持下？",
+      "reference_answer": "由荷兰可持续发展基金会（SUREAC）同另外四家荷兰公司在荷兰住房、空间发展与环境部的支持下开发。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "source_document_id": "pdf:绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "reference_page": [
+          11
+        ],
+        "pdf_physical_page": [
+          65
+        ]
+      }
+    },
+    {
+      "uid": "02-00697",
+      "query": "我国将地震烈度划分为多少个级别？建筑物抗震设防的重点是哪些烈度地区？",
+      "reference_answer": "划分为12个级别，从1至12度。抗震设防的重点是地震烈度为7度、8度、9度的地区。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "source_document_id": "pdf:绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "reference_page": [
+          13
+        ],
+        "pdf_physical_page": [
+          74
+        ]
+      }
+    },
+    {
+      "uid": "02-00698",
+      "query": "处于地震设防区的绿色建筑设计主要应考虑哪几个因素？",
+      "reference_answer": "选择对抗震设防有利的基地；建筑体型简洁规整；采取加强整体性构造的措施；减轻建筑物自重。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "source_document_id": "pdf:绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "reference_page": [
+          13
+        ],
+        "pdf_physical_page": [
+          74
+        ]
+      }
+    },
+    {
+      "uid": "02-00699",
+      "query": "《绿色建筑设计原理》援引2006版《绿色建筑评价标准》第4.1.2条时，在洪涝灾害和泥石流之外还列举了哪种土壤威胁？",
+      "reference_answer": "含氡土壤的威胁。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "source_document_id": "pdf:绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "reference_page": [
+          13
+        ],
+        "pdf_physical_page": [
+          74
+        ]
+      }
+    },
+    {
+      "uid": "02-00700",
+      "query": "《绿色建筑评价标准》4.4.2条对建筑造型提出了什么要求？",
+      "reference_answer": "建筑造型要简约，无大量装饰性构件。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "source_document_id": "pdf:绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "reference_page": [
+          13
+        ],
+        "pdf_physical_page": [
+          74
+        ]
+      }
+    },
+    {
+      "uid": "02-00703",
+      "query": "在施工准备过程中，建筑师和各专业设计师首先需要做什么？",
+      "reference_answer": "向施工单位对施工设计图、施工要求和构造作法进行交底说明。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "source_document_id": "pdf:绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "reference_page": [
+          14
+        ],
+        "pdf_physical_page": [
+          79
+        ]
+      }
+    },
+    {
+      "uid": "02-00707",
+      "query": "按《绿色建筑设计原理》的绿色建筑总平面设计图纸要求，可根据需要绘制哪些分析图来说明方案特性？",
+      "reference_answer": "可绘制功能分区、空间组合及景观、交通、地形、绿地布置、日照和分期建设等分析图。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "source_document_id": "pdf:绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "reference_page": [
+          15
+        ],
+        "pdf_physical_page": [
+          83
+        ]
+      }
+    },
+    {
+      "uid": "02-00708",
+      "query": "《绿色建筑设计原理》列出的建筑方案平面图中，需要标注哪些平面尺寸和标高？",
+      "reference_answer": "标注平面总尺寸、开间尺寸、进深尺寸或柱网尺寸，以及各楼层地面标高和屋面标高。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "source_document_id": "pdf:绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "reference_page": [
+          15
+        ],
+        "pdf_physical_page": [
+          83
+        ]
+      }
+    },
+    {
+      "uid": "02-00709",
+      "query": "初步设计阶段的设计文件主要包括哪些？",
+      "reference_answer": "主要包括设计说明书、有关专业的设计图纸、工程概算书。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "source_document_id": "pdf:绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "reference_page": [
+          15
+        ],
+        "pdf_physical_page": [
+          83
+        ]
+      }
+    },
+    {
+      "uid": "02-00712",
+      "query": "绿色住宅建筑在场地规划中，住区出入口到达公共交通站点的步行距离不宜超过多少米？",
+      "reference_answer": "不宜超过500米。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "source_document_id": "pdf:绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "reference_page": [
+          16
+        ],
+        "pdf_physical_page": [
+          89
+        ]
+      }
+    },
+    {
+      "uid": "02-00713",
+      "query": "对于选址在交通干线两侧的住宅建筑，应采取什么措施？",
+      "reference_answer": "需要在临街外窗和护栏结构等方面采取有效的隔声措施。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "source_document_id": "pdf:绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "reference_page": [
+          16
+        ],
+        "pdf_physical_page": [
+          89
+        ]
+      }
+    },
+    {
+      "uid": "02-00716",
+      "query": "绿色住宅建筑在规划设计时，应进行什么模拟预测分析和优化？",
+      "reference_answer": "应进行风环境模拟预测分析和优化，并在模拟分析的基础上采取相应的应对措施改善室外风环境。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "source_document_id": "pdf:绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "reference_page": [
+          17
+        ],
+        "pdf_physical_page": [
+          93
+        ]
+      }
+    },
+    {
+      "uid": "02-00717",
+      "query": "《绿色建筑设计原理》在讨论绿色住宅热岛效应时，给出的城乡年均气温差通常值和控制上限各是多少？",
+      "reference_answer": "通常为1℃左右，控制上限为1.5℃。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "source_document_id": "pdf:绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "reference_page": [
+          17
+        ],
+        "pdf_physical_page": [
+          93
+        ]
+      }
+    },
+    {
+      "uid": "02-00720",
+      "query": "按《绿色建筑设计原理》对绿色住宅室外环境的说明，室外透水地面所占比例的下限是多少？哪类地面可计入？",
+      "reference_answer": "室外透水地面所占比例不应小于45%。可计入自然裸露地面、公共绿地、绿化地面，以及镂空面积不小于40%的镂空铺装，例如植草砖铺装。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "source_document_id": "pdf:绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "reference_page": [
+          17
+        ],
+        "pdf_physical_page": [
+          93
+        ]
+      }
+    },
+    {
+      "uid": "02-00721",
+      "query": "地热资源具有什么特点？开发地热时影响利用的三个因素是什么？",
+      "reference_answer": "地热资源是在长久的地质年代中形成的，短期内不可再生。影响利用的因素有水量、水温、水质。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "source_document_id": "pdf:绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "reference_page": [
+          18
+        ],
+        "pdf_physical_page": [
+          98
+        ]
+      }
+    },
+    {
+      "uid": "02-00722",
+      "query": "据《绿色建筑设计原理》引用的《地源热泵系统工程技术规范》，地下水换热系统应怎样回灌换热后的地下水？",
+      "reference_answer": "必须采取可靠的回灌措施，将换热后的地下水全部回灌到同一含水层，避免浪费和污染地下水资源。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "source_document_id": "pdf:绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "reference_page": [
+          18
+        ],
+        "pdf_physical_page": [
+          98
+        ]
+      }
+    },
+    {
+      "uid": "02-00723",
+      "query": "对于以采暖为主地区，长期使用地下埋管式地源热泵会出现什么问题？",
+      "reference_answer": "长期使用后，土温度会逐渐下降，以至冬季机组运行效率和功率下降，甚至不能正常运行。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "source_document_id": "pdf:绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "reference_page": [
+          18
+        ],
+        "pdf_physical_page": [
+          98
+        ]
+      }
+    },
+    {
+      "uid": "02-00729",
+      "query": "我国水资源短缺可分为哪四种形式？",
+      "reference_answer": "工程型缺水、资源型缺水、污染型缺水、设施型缺水。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "source_document_id": "pdf:绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "reference_page": [
+          19
+        ],
+        "pdf_physical_page": [
+          112
+        ]
+      }
+    },
+    {
+      "uid": "02-00731",
+      "query": "据《绿色建筑设计原理》，对于多层砌筑结构，改用商品砂浆替代现场搅拌砂浆可减少多少砂浆消耗量？",
+      "reference_answer": "可节约30%的砂浆消耗量。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "source_document_id": "pdf:绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "reference_page": [
+          20
+        ],
+        "pdf_physical_page": [
+          107
+        ]
+      }
+    },
+    {
+      "uid": "02-00732",
+      "query": "据《绿色建筑设计原理》在绿色住宅节材部分援引的要求，现浇混凝土应采用什么混凝土？商品砂浆的使用量应超过砂浆总用量的多少？",
+      "reference_answer": "现浇混凝土应全部采用预拌混凝土，商品砂浆使用量应超过砂浆总用量的50%。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "source_document_id": "pdf:绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "reference_page": [
+          20
+        ],
+        "pdf_physical_page": [
+          107
+        ]
+      }
+    },
+    {
+      "uid": "02-00733",
+      "query": "据《绿色建筑设计原理》讨论绿色住宅材料时列出的量化指标，废弃物制成的建材用量占同类建材的比例、废弃物替代同类产品原材料的比例，分别不得低于多少？",
+      "reference_answer": "建材用量占同类建材的比例不得低于30%，废弃物替代同类产品原材料的比例不得低于20%。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "source_document_id": "pdf:绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "reference_page": [
+          20
+        ],
+        "pdf_physical_page": [
+          107
+        ]
+      }
+    },
+    {
+      "uid": "02-00734",
+      "query": "据2010年出版的《绿色建筑设计原理》在节材部分引用的要求，绿色住宅所用建筑材料按重量计，在距离施工现场多远以内生产的部分应至少占多少？",
+      "reference_answer": "在距施工现场500千米以内生产的材料，至少占材料总重量的70%。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "source_document_id": "pdf:绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "reference_page": [
+          20
+        ],
+        "pdf_physical_page": [
+          107
+        ]
+      }
+    },
+    {
+      "uid": "02-00736",
+      "query": "节水管理制度主要包括哪些内容？",
+      "reference_answer": "按照高质高用、低质低用的梯级用水原则制定节水方案；采用分户、分类的计量与收费；建立物业内部的节水管理机制；节水指标达到设计要求。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "source_document_id": "pdf:绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "reference_page": [
+          21
+        ],
+        "pdf_physical_page": [
+          111
+        ]
+      }
+    },
+    {
+      "uid": "02-00737",
+      "query": "据《绿色建筑设计原理》，哪个机构在1996年10月发布了 ISO 14000 系列标准？书中提到物业管理部门采用该系列中的哪项环境管理体系认证？",
+      "reference_answer": "国际标准化组织发布 ISO 14000 系列标准。书中提到物业管理部门通过 ISO 14001 环境管理体系认证。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "source_document_id": "pdf:绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "reference_page": [
+          21
+        ],
+        "pdf_physical_page": [
+          111
+        ]
+      }
+    },
+    {
+      "uid": "02-00738",
+      "query": "据《绿色建筑设计原理》，居住区智能化系统可参照《居住区智能化系统配置与技术要求》配置哪些子系统？",
+      "reference_answer": "安全防范子系统、管理与设备监控子系统、信息网络子系统。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "source_document_id": "pdf:绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "reference_page": [
+          21
+        ],
+        "pdf_physical_page": [
+          111
+        ]
+      }
+    },
+    {
+      "uid": "02-00739",
+      "query": "2010年出版的《绿色建筑设计原理》在规范物业管理部分提到，绿色住宅的垃圾分类收集率一般应达到多少？",
+      "reference_answer": "90%以上。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "source_document_id": "pdf:绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "reference_page": [
+          21
+        ],
+        "pdf_physical_page": [
+          111
+        ]
+      }
+    },
+    {
+      "uid": "02-00740",
+      "query": "处理生活垃圾的方法主要有哪几种？为什么有机厨余垃圾的生物处理得到推广应用？",
+      "reference_answer": "主要有卫生填埋、焚烧、生物处理等。有机厨余垃圾的生物处理具有减量化、资源化效果好等特点。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "source_document_id": "pdf:绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "reference_page": [
+          21
+        ],
+        "pdf_physical_page": [
+          111
+        ]
+      }
+    },
+    {
+      "uid": "02-00742",
+      "query": "《绿色建筑设计原理》第6章的自然灾害分类续表在“地震灾害”一栏列出了哪四种地震？",
+      "reference_answer": "构造地震、陷落地震、矿山地震和水库地震。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "source_document_id": "pdf:绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "reference_page": [
+          22
+        ],
+        "pdf_physical_page": [
+          116
+        ]
+      }
+    },
+    {
+      "uid": "02-00743",
+      "query": "据《绿色建筑设计原理》关于绿色公共建筑选址的说明，哪些典型地段不利于建筑抗震？书中引用哪项标准作为防汛能力的依据？",
+      "reference_answer": "应避开断裂带、易液化土和人工填土等不利于抗震的地段。书中援引《防洪标准》（GB 50201）作为防汛能力的依据。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "source_document_id": "pdf:绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "reference_page": [
+          22
+        ],
+        "pdf_physical_page": [
+          116
+        ]
+      }
+    },
+    {
+      "uid": "02-00745",
+      "query": "据《绿色建筑设计原理》，冬季寒冷地区和多沙暴地区选择绿色公共建筑场址时，还应考虑避开容易出现什么风环境现象的场址？",
+      "reference_answer": "应考虑避开容易发生风切变的场址。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "source_document_id": "pdf:绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "reference_page": [
+          22
+        ],
+        "pdf_physical_page": [
+          116
+        ]
+      }
+    },
+    {
+      "uid": "02-00748",
+      "query": "分布式热电冷联供技术的能源利用效率可达多少以上？",
+      "reference_answer": "80%以上。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "source_document_id": "pdf:绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "reference_page": [
+          23
+        ],
+        "pdf_physical_page": [
+          123
+        ]
+      }
+    },
+    {
+      "uid": "02-00749",
+      "query": "在哪些地区发展分布式热电冷联供技术可降低电网夏季高峰负荷？",
+      "reference_answer": "除夏热冬暖地区和温和地区之外。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "source_document_id": "pdf:绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "reference_page": [
+          23
+        ],
+        "pdf_physical_page": [
+          123
+        ]
+      }
+    },
+    {
+      "uid": "02-00752",
+      "query": "按《绿色建筑设计原理》表6-5的续表，高等院校教学、实验楼每学生每天的最高日生活用水定额是多少？",
+      "reference_answer": "40～50 L/（学生·日）。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "source_document_id": "pdf:绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "reference_page": [
+          24
+        ],
+        "pdf_physical_page": [
+          127
+        ]
+      }
+    },
+    {
+      "uid": "02-00759",
+      "query": "据《绿色建筑设计原理》讨论的绿色公共建筑节材要求，建筑施工、旧建筑拆除和场地清理产生的固体废弃物，回收利用率不得低于多少？",
+      "reference_answer": "回收利用率不得低于30%。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "source_document_id": "pdf:绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "reference_page": [
+          25
+        ],
+        "pdf_physical_page": [
+          131
+        ]
+      }
+    },
+    {
+      "uid": "02-00761",
+      "query": "非传统水源可用于哪些用途？",
+      "reference_answer": "绿化灌溉、水景用水、洗车用水、消防用水、浇洒道路用水等。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "source_document_id": "pdf:绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "reference_page": [
+          26
+        ],
+        "pdf_physical_page": [
+          136
+        ]
+      }
+    },
+    {
+      "uid": "02-00762",
+      "query": "哪些装饰构件被视为不具备功能作用？",
+      "reference_answer": "不具备遮阳、导光、导风、载物、辅助绿化等作用的飘板、格栅和构架等；仅为追求标志性效果在屋顶等处设立的大型塔、球、曲面等异形构件。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "source_document_id": "pdf:绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "reference_page": [
+          26
+        ],
+        "pdf_physical_page": [
+          136
+        ]
+      }
+    },
+    {
+      "uid": "02-00763",
+      "query": "灵活隔断主要适用于哪类公共建筑？",
+      "reference_answer": "主要适用于办公、商场类公共建筑。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "source_document_id": "pdf:绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "reference_page": [
+          26
+        ],
+        "pdf_physical_page": [
+          136
+        ]
+      }
+    },
+    {
+      "uid": "02-00765",
+      "query": "在建筑的高窗位置可采用哪些措施引入自然光线？",
+      "reference_answer": "可采用反光板、折光棱镜玻璃等措施。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "source_document_id": "pdf:绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "reference_page": [
+          26
+        ],
+        "pdf_physical_page": [
+          136
+        ]
+      }
+    },
+    {
+      "uid": "02-00766",
+      "query": "在建筑的高窗位置采取反光板、折光棱镜玻璃等措施有什么作用？",
+      "reference_answer": "不仅可以将更多的自然光线引入室内，而且可以改善室内自然采光形成照度的均匀性和稳定性。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "source_document_id": "pdf:绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "reference_page": [
+          27
+        ],
+        "pdf_physical_page": [
+          139
+        ]
+      }
+    },
+    {
+      "uid": "02-00771",
+      "query": "《绿色建筑设计原理》建议在建筑选址时查阅哪类历史资料？还应通过地质勘测确定什么？",
+      "reference_answer": "宜查阅基地较长时期的资料，了解是否发生过地质灾害。地质勘测应判断当地条件适合多大高度的建筑。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "source_document_id": "pdf:绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "reference_page": [
+          28
+        ],
+        "pdf_physical_page": [
+          142
+        ]
+      }
+    },
+    {
+      "uid": "02-00772",
+      "query": "建筑设计与结构设计在整个绿色建筑设计过程中起什么作用？",
+      "reference_answer": "是对整个建筑物的外观效果、结构稳定方面起着至关重要的作用。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "source_document_id": "pdf:绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "reference_page": [
+          28
+        ],
+        "pdf_physical_page": [
+          142
+        ]
+      }
+    },
+    {
+      "uid": "02-00773",
+      "query": "2010年出版的《绿色建筑设计原理》如何比较当时我国混凝土结构规范与国际上一些通用标准所设定的安全度水平？",
+      "reference_answer": "书中认为当时我国混凝土结构规范设定的安全度水平偏低，部分情况差距较大。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "source_document_id": "pdf:绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "reference_page": [
+          28
+        ],
+        "pdf_physical_page": [
+          142
+        ]
+      }
+    },
+    {
+      "uid": "02-00774",
+      "query": "据《绿色建筑设计原理》，厂房的封闭楼梯间门用于划分防火分区时，书中提出的最低防火门等级是什么？",
+      "reference_answer": "书中提出至少采用乙级防火门。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "source_document_id": "pdf:绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "reference_page": [
+          28
+        ],
+        "pdf_physical_page": [
+          142
+        ]
+      }
+    },
+    {
+      "uid": "02-00776",
+      "query": "保证建筑的耐久性和适应性，第一是什么？第二是什么？",
+      "reference_answer": "第一是保证建筑的使用功能并不与建筑形式挂死，不会因为丧失建筑原功能而使建筑被废弃；第二是不断的运用新技术、新能源改造建筑，使之能不断地满足人们生活的新需求。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "source_document_id": "pdf:绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "reference_page": [
+          29
+        ],
+        "pdf_physical_page": [
+          146
+        ]
+      }
+    },
+    {
+      "uid": "02-00779",
+      "query": "发展生态节能建筑主要包括哪两个方面内容？",
+      "reference_answer": "第一，节约，即提高供暖（空调）系统效率和减少建筑本身所散失的能源；第二，开发，即开发利用新能源。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "source_document_id": "pdf:绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "reference_page": [
+          29
+        ],
+        "pdf_physical_page": [
+          146
+        ]
+      }
+    },
+    {
+      "uid": "02-00780",
+      "query": "减少建筑本身能量散失，主要包括从哪几个方面进行设计？",
+      "reference_answer": "主要包括从外窗、遮阳系统、外围护墙及节能新风系统四个方面进行设计。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "source_document_id": "pdf:绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "reference_page": [
+          29
+        ],
+        "pdf_physical_page": [
+          146
+        ]
+      }
+    },
+    {
+      "uid": "02-00781",
+      "query": "《绿色建筑设计原理》介绍宝山顾村会所的节水设计时，列举的双冲坐便器每次冲水量低于多少？最低为多少？",
+      "reference_answer": "每次冲水量低于6 L，最低为3 L。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "source_document_id": "pdf:绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "reference_page": [
+          30
+        ],
+        "pdf_physical_page": [
+          151
+        ]
+      }
+    },
+    {
+      "uid": "02-00782",
+      "query": "感应水龙头除了节约用水外，还有什么优点？",
+      "reference_answer": "更加卫生，避免了交叉感染的机会。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "source_document_id": "pdf:绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "reference_page": [
+          30
+        ],
+        "pdf_physical_page": [
+          151
+        ]
+      }
+    },
+    {
+      "uid": "02-00783",
+      "query": "《绿色建筑设计原理》介绍宝山顾村会所的节水设计时，怎样利用基地北侧的河水冲洗卫生间？",
+      "reference_answer": "在基地内设渗水井，利用土壤的自然过滤作用净化河水，再用于冲洗卫生间。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "source_document_id": "pdf:绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "reference_page": [
+          30
+        ],
+        "pdf_physical_page": [
+          151
+        ]
+      }
+    },
+    {
+      "uid": "02-00784",
+      "query": "《绿色建筑设计原理》所说的建筑自然和谐性，体现的是哪三者之间的何种关系？",
+      "reference_answer": "表示人、建筑、自然三者之间的共生、持续、平衡的关系。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "source_document_id": "pdf:绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "reference_page": [
+          30
+        ],
+        "pdf_physical_page": [
+          151
+        ]
+      }
+    },
+    {
+      "uid": "02-00785",
+      "query": "长谷川逸子在湘南台文化中心设计中主张什么？",
+      "reference_answer": "主张将人类与建筑共同视为地球生态系统的一部分，建筑必须迎合因其出现而被破坏的自然，成为人类与自然对话的一种交流手段。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "source_document_id": "pdf:绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "reference_page": [
+          30
+        ],
+        "pdf_physical_page": [
+          151
+        ]
+      }
+    },
+    {
+      "uid": "02-00786",
+      "query": "为什么北京科技大学体育馆的采光使用光导管？",
+      "reference_answer": "因为如果用开天窗的方法采集自然光，会受到杆件遮挡，效果不甚理想，而使用光导管可以很好地解决这个问题。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "source_document_id": "pdf:绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "reference_page": [
+          31
+        ],
+        "pdf_physical_page": [
+          156
+        ]
+      }
+    },
+    {
+      "uid": "02-00787",
+      "query": "据《绿色建筑设计原理》对北京科技大学体育馆的分析，该馆较小的体形系数对保温性能有何影响？",
+      "reference_answer": "有助于提高该馆的保温性能。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "source_document_id": "pdf:绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "reference_page": [
+          31
+        ],
+        "pdf_physical_page": [
+          156
+        ]
+      }
+    },
+    {
+      "uid": "02-00788",
+      "query": "据《绿色建筑设计原理》，北京科技大学体育馆为减小东西向日晒的影响，东西外墙在开窗量和幕墙选材上如何处理？",
+      "reference_answer": "东西外墙采用相对封闭的设计，仅设置少量外窗，大部分采用复合金属幕墙。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "source_document_id": "pdf:绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "reference_page": [
+          31
+        ],
+        "pdf_physical_page": [
+          156
+        ]
+      }
+    },
+    {
+      "uid": "02-00790",
+      "query": "国家体育场的设计大纲要求其设计应充分体现什么思想？",
+      "reference_answer": "应充分体现可持续发展的思想，采用世界先进可行的环保技术和建材，最大限度地利用自然通风和自然采光。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "source_document_id": "pdf:绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "reference_page": [
+          31
+        ],
+        "pdf_physical_page": [
+          156
+        ]
+      }
+    },
+    {
+      "uid": "02-00795",
+      "query": "《城市居住区规划设计规范》（GB 50180）的制定目的是什么？",
+      "reference_answer": "在居住区规划范围的有限空间里，确保居民基本的居住条件与生活环境，经济、合理、有效地使用土地和空间，提高居住区规划设计的科学性、适用性、先进性与可比性。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "source_document_id": "pdf:绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "reference_page": [
+          32
+        ],
+        "pdf_physical_page": [
+          160
+        ]
+      }
+    },
+    {
+      "uid": "02-00801",
+      "query": "居住区智能化系统的建设应贯彻什么原则？",
+      "reference_answer": "贯彻总体设计、分步实施的原则。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "source_document_id": "pdf:绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "reference_page": [
+          34
+        ],
+        "pdf_physical_page": [
+          171
+        ]
+      }
+    },
+    {
+      "uid": "02-00805",
+      "query": "绿色公共建筑的设计是否可以参照传统建筑的相关规范？",
+      "reference_answer": "可以参照，但不能笼统拿来就用，必须确认是否属于绿色建筑的范畴，挑选与绿色建筑有关的条例，充分利用好相关规范已有的成果。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "source_document_id": "pdf:绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "reference_page": [
+          34
+        ],
+        "pdf_physical_page": [
+          171
+        ]
+      }
+    },
+    {
+      "uid": "02-00807",
+      "query": "据《绿色建筑设计原理》表8-25，出口光形式为开敞式的荧光灯灯具，最低效率是多少？",
+      "reference_answer": "最低效率为75%。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "source_document_id": "pdf:绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "reference_page": [
+          35
+        ],
+        "pdf_physical_page": [
+          174
+        ]
+      }
+    },
+    {
+      "uid": "02-00810",
+      "query": "《建筑照明设计标准》采用什么作为照明节能的评价指标？",
+      "reference_answer": "采用房间或场所一般照明的照明功率密度（LPD）作为照明节能的评价指标。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "source_document_id": "pdf:绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "reference_page": [
+          35
+        ],
+        "pdf_physical_page": [
+          174
+        ]
+      }
+    },
+    {
+      "uid": "02-00816",
+      "query": "在同样照度的条件下，天然光的辨认能力与人工光相比如何？",
+      "reference_answer": "天然光的辨认能力优于人工光，有利于人们工作、生活、保护视力和提高劳动生产率。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "source_document_id": "pdf:绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "reference_page": [
+          37
+        ],
+        "pdf_physical_page": [
+          184
+        ]
+      }
+    },
+    {
+      "uid": "02-00818",
+      "query": "《空调通风系统清洗规范》（GB 19210）中，空调系统开启前应对哪些部件进行全面检查、清洗或更换？",
+      "reference_answer": "应对系统的过滤器、表冷器、加热器、加湿器、冷凝水盘进行全面检查、清洗或更换。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "source_document_id": "pdf:绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "reference_page": [
+          37
+        ],
+        "pdf_physical_page": [
+          184
+        ]
+      }
+    },
+    {
+      "uid": "02-00821",
+      "query": "据《绿色建筑设计原理》，居住小区给水管网无调节设施时，加压泵站宜怎样运行，泵组出水量有什么要求？建筑内采用高位水箱调节时，水泵的最大出水量有何下限？",
+      "reference_answer": "宜采用调速泵组或额定转速泵编组运行。泵组最大出水量不应小于小区给水设计流量，并应以消防工况校核。采用高位水箱调节时，水泵最大出水量不应小于最大小时用水量。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "source_document_id": "pdf:绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "reference_page": [
+          38
+        ],
+        "pdf_physical_page": [
+          188
+        ]
+      }
+    },
+    {
+      "uid": "02-00823",
+      "query": "气压给水设备的选择应符合什么规定？",
+      "reference_answer": "气压水罐内的最低工作压力，应满足管网最不利处的配水点所需水压；最高工作压力不得使管网最大水压处配水点的水压大于0.55兆帕；水泵（或泵组）的流量不应小于给水系统最大小时用水量的1.2倍。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "source_document_id": "pdf:绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "reference_page": [
+          38
+        ],
+        "pdf_physical_page": [
+          188
+        ]
+      }
+    },
+    {
+      "uid": "02-00824",
+      "query": "完整的建筑排水系统基本由哪些部分组成？",
+      "reference_answer": "由卫生器具、排水管道、通气管道、清通设备、抽升设备和污水处理局部构筑物部分组成。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "source_document_id": "pdf:绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "reference_page": [
+          38
+        ],
+        "pdf_physical_page": [
+          188
+        ]
+      }
+    },
+    {
+      "uid": "02-00825",
+      "query": "《绿色建筑设计原理》第9.1.5节援引了哪两个标准作为绿色建筑排水设施选型的依据？请按该节给出的编号作答。",
+      "reference_answer": "《建筑给水排水设计规范》（GB 50015—2003）和《绿色建筑评价标准》（GB 50378—2006）。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "source_document_id": "pdf:绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "reference_page": [
+          38
+        ],
+        "pdf_physical_page": [
+          188
+        ]
+      }
+    },
+    {
+      "uid": "02-00827",
+      "query": "通风、空气调节系统的风管宜采用什么截面形状？其最大长、短边之比不应超过多少？",
+      "reference_answer": "宜采用圆形或长、短边之比不大于4的矩形截面，最大长、短边之比不应超过10。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "source_document_id": "pdf:绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "reference_page": [
+          39
+        ],
+        "pdf_physical_page": [
+          200
+        ]
+      }
+    },
+    {
+      "uid": "02-00828",
+      "query": "除尘系统的风管宜采用什么形式？",
+      "reference_answer": "宜采用明设的圆形钢制风管，其接头和接缝应严密、平滑。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "source_document_id": "pdf:绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "reference_page": [
+          39
+        ],
+        "pdf_physical_page": [
+          200
+        ]
+      }
+    },
+    {
+      "uid": "02-00829",
+      "query": "通风设备、风管及配件应根据什么采取防腐措施？",
+      "reference_answer": "应根据其所处的环境和输送的气体或粉尘的温度、腐蚀性等，采用防腐材料制作或采取相应的防腐措施。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "source_document_id": "pdf:绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "reference_page": [
+          39
+        ],
+        "pdf_physical_page": [
+          200
+        ]
+      }
+    },
+    {
+      "uid": "02-00830",
+      "query": "对于排除有害气体或含有粉尘的通风系统，其风管的排风口宜采用什么形式？",
+      "reference_answer": "宜采用锥形风帽或防雨风帽。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "source_document_id": "pdf:绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "reference_page": [
+          39
+        ],
+        "pdf_physical_page": [
+          200
+        ]
+      }
+    },
+    {
+      "uid": "02-00832",
+      "query": "据《绿色建筑设计原理》关于人防通风设备选型的说明，通常怎样选择风管材料和风管、设备的保温材料？接触腐蚀性气体的风管及柔性接头有什么例外？",
+      "reference_answer": "风管应采用非燃材料制作，风管及设备的保温材料也应采用非燃材料。接触腐蚀性气体的风管及柔性接头可采用难燃材料。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "source_document_id": "pdf:绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "reference_page": [
+          40
+        ],
+        "pdf_physical_page": [
+          206
+        ]
+      }
+    },
+    {
+      "uid": "02-00833",
+      "query": "据《绿色建筑设计原理》关于人防通风设备选型的说明，防火阀温度熔断器的动作温度宜是多少？",
+      "reference_answer": "宜为70 ℃。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "source_document_id": "pdf:绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "reference_page": [
+          40
+        ],
+        "pdf_physical_page": [
+          206
+        ]
+      }
+    },
+    {
+      "uid": "02-00835",
+      "query": "滤毒通风的新风量应满足人员新风量要求，且应满足什么要求？",
+      "reference_answer": "应满足最小防毒通道换气量要求。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "source_document_id": "pdf:绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "reference_page": [
+          40
+        ],
+        "pdf_physical_page": [
+          206
+        ]
+      }
+    },
+    {
+      "uid": "02-00836",
+      "query": "据《绿色建筑设计原理》第9.4.5节第（3）至第（6）项，如何确定所选消防设备的消防能力？节水、耐火和手动操作有哪些要求？",
+      "reference_answer": "按建筑防火面积选择具备相应消防能力的设备。应选择节水高效、满足耐火性能要求的设备，需手动操作的设备应动作简单、操作方便。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "source_document_id": "pdf:绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "reference_page": [
+          41
+        ],
+        "pdf_physical_page": [
+          209
+        ]
+      }
+    },
+    {
+      "uid": "02-00837",
+      "query": "绿色建筑消防水源应该采用什么水？",
+      "reference_answer": "应该采用非传统水源。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "source_document_id": "pdf:绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "reference_page": [
+          41
+        ],
+        "pdf_physical_page": [
+          209
+        ]
+      }
+    },
+    {
+      "uid": "02-00838",
+      "query": "《绿色建筑设计原理》的消火栓设备规格表中，每支水枪流量低于5升每秒的室内消火栓，其栓口和消防水带的直径各是多少？",
+      "reference_answer": "栓口和消防水带的直径均为50毫米。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "source_document_id": "pdf:绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "reference_page": [
+          41
+        ],
+        "pdf_physical_page": [
+          209
+        ]
+      }
+    },
+    {
+      "uid": "02-00840",
+      "query": "排烟风机的排烟量应考虑多少的漏风量？",
+      "reference_answer": "10%～20%。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "source_document_id": "pdf:绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "reference_page": [
+          41
+        ],
+        "pdf_physical_page": [
+          209
+        ]
+      }
+    },
+    {
+      "uid": "02-00841",
+      "query": "传统的建筑功能设计主要包括哪三个方面？",
+      "reference_answer": "建筑安全性设计、建筑实用性设计和建筑耐久性设计。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "source_document_id": "pdf:绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "reference_page": [
+          42
+        ],
+        "pdf_physical_page": [
+          215
+        ]
+      }
+    },
+    {
+      "uid": "02-00843",
+      "query": "建筑实用性设计包括哪些内容？",
+      "reference_answer": "包括建筑功能设计、通风采光设计、保温隔热设计、水电暖通设计等。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "source_document_id": "pdf:绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "reference_page": [
+          42
+        ],
+        "pdf_physical_page": [
+          215
+        ]
+      }
+    },
+    {
+      "uid": "02-00844",
+      "query": "《绿色建筑设计原理》在讨论建筑抗震安全时，援引了哪项于2002年1月1日起施行的地震安全性评价法规？",
+      "reference_answer": "国务院令第323号《地震安全性评价管理条例》。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "source_document_id": "pdf:绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "reference_page": [
+          42
+        ],
+        "pdf_physical_page": [
+          215
+        ]
+      }
+    },
+    {
+      "uid": "02-00847",
+      "query": "北京奥运会青岛国际帆船中心通过什么系统实现能源循环？",
+      "reference_answer": "通过二级太阳能循环系统实现能源循环。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "source_document_id": "pdf:绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "reference_page": [
+          43
+        ],
+        "pdf_physical_page": [
+          220
+        ]
+      }
+    },
+    {
+      "uid": "02-00848",
+      "query": "绿色建筑的人性化设计包括哪些内容？",
+      "reference_answer": "包括建筑环境的宜人性、建筑空间的灵活性，以及传统特色与现代技术相统一、建筑理论与环境科学相融合等。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "source_document_id": "pdf:绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "reference_page": [
+          43
+        ],
+        "pdf_physical_page": [
+          220
+        ]
+      }
+    },
+    {
+      "uid": "02-00849",
+      "query": "当建筑获得相应的领域特性，人们被建筑环境的气氛感染，这样的空间具有什么属性？",
+      "reference_answer": "具有精神属性，不再是生硬的钢筋混凝土墙板的组合。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "source_document_id": "pdf:绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "reference_page": [
+          43
+        ],
+        "pdf_physical_page": [
+          220
+        ]
+      }
+    },
+    {
+      "uid": "02-00851",
+      "query": "绿色建筑设计在功能主义方面与传统的功能主义有何不同？",
+      "reference_answer": "绿色建筑设计站在人与自然和谐共处的立场上，提出耐久适用、节约环保、健康舒适、安全可靠、自然和谐、低耗高效、绿色文明、科技用好的要求，是一种绿色化与人性化的回归。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "source_document_id": "pdf:绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "reference_page": [
+          44
+        ],
+        "pdf_physical_page": [
+          230
+        ]
+      }
+    },
+    {
+      "uid": "02-00854",
+      "query": "绿色建筑理论把什么提到同一高度？",
+      "reference_answer": "把建筑、人和自然提到同一高度，要求建筑与自然协调，要求建筑的使用是可持续的，不是以破坏环境的大规模资源消耗为代价。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "source_document_id": "pdf:绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "reference_page": [
+          44
+        ],
+        "pdf_physical_page": [
+          230
+        ]
+      }
+    },
+    {
+      "uid": "02-00855",
+      "query": "绿色建筑设计与传统建筑设计是什么关系？",
+      "reference_answer": "绿色建筑设计是在传统建筑设计基础上演变过来的，是一脉相承的建筑体系，是传统建筑设计的延伸和深化。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "source_document_id": "pdf:绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "reference_page": [
+          44
+        ],
+        "pdf_physical_page": [
+          230
+        ]
+      }
+    },
+    {
+      "uid": "02-00856",
+      "query": "按《绿色建筑设计原理》关于政策引导的讨论，房地产企业应如何考虑宏观政策和市场需求？",
+      "reference_answer": "企业应落实相关政策，顺应市场需求，并将宏观政策作为制定合理投资决策的一项依据。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "source_document_id": "pdf:绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "reference_page": [
+          45
+        ],
+        "pdf_physical_page": [
+          234
+        ]
+      }
+    },
+    {
+      "uid": "02-00858",
+      "query": "原建设部在2005年2月23日颁发了什么文件？",
+      "reference_answer": "颁发了《贯彻落实科学发展观大力发展节能与绿色建筑》的文件。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "source_document_id": "pdf:绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "reference_page": [
+          45
+        ],
+        "pdf_physical_page": [
+          234
+        ]
+      }
+    },
+    {
+      "uid": "02-00859",
+      "query": "《国家中长期科学和技术发展规划纲要（2006～2020年）》中将“建筑节能与绿色建筑”作为哪个重点领域下的优先项目？",
+      "reference_answer": "作为“城镇化与城市发展”重点领域下的优先项目。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "source_document_id": "pdf:绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "reference_page": [
+          45
+        ],
+        "pdf_physical_page": [
+          234
+        ]
+      }
+    },
+    {
+      "uid": "02-00860",
+      "query": "住房和城乡建设部决定在“十一五”期间启动什么示范工程？",
+      "reference_answer": "启动“百项绿色建筑示范工程与一百项低能耗建筑示范工程”。",
+      "category_code": "02",
+      "category_zh": "绿色建筑理论、技术与可持续评价体系",
+      "category_en": "Green Building Theory, Technologies, and Sustainable Assessment Systems",
+      "meta_info": {
+        "file_name": "绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "source_document_id": "pdf:绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf",
+        "reference_page": [
+          45
+        ],
+        "pdf_physical_page": [
+          234
+        ]
+      }
+    }
+  ],
+  "source_documents": [
+    "pdf:12946594_绿色建筑设计与技术.pdf",
+    "pdf:绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf"
+  ],
+  "pdf_bibliography": {
+    "12946594_绿色建筑设计与技术.pdf": "[C14] 杨维菊. (2011). 绿色建筑设计与技术. 东南大学出版社. ISBN 978-7-5641-2603-2.",
+    "绿色建筑设计原理_12609779_北京市：中国建筑工业出版社_2010.05_宗敏主编_Pg262.pdf": "[C15] 宗敏. (2010). 绿色建筑设计原理. 中国建筑工业出版社. ISBN 978-7-112-11848-9."
+  }
+}

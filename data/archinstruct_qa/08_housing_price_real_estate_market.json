@@ -1,0 +1,540 @@
+{
+  "category_code": "08",
+  "category_zh": "住宅价格数据分析与房地产市场知识",
+  "category_en": "Housing Price Data Analysis and Real Estate Market Knowledge",
+  "qa_count": 105,
+  "release_qa_count": 33,
+  "examples": [
+    {
+      "uid": "08-00002",
+      "query": "锦顺名居的建筑类型、绿化率和容积率分别是多少？",
+      "reference_answer": "锦顺名居的建筑类型为塔楼和高层，绿化率为百分之二十，容积率为六点九二。",
+      "category_code": "08",
+      "category_zh": "住宅价格数据分析与房地产市场知识",
+      "category_en": "Housing Price Data Analysis and Real Estate Market Knowledge",
+      "meta_info": {
+        "file_name": "house price.docx",
+        "source_document_id": "08 house price\\house price.docx",
+        "reference_page": [
+          1
+        ]
+      },
+      "source_excerpt": "第1页，楼盘规划信息"
+    },
+    {
+      "uid": "08-00005",
+      "query": "锦顺名居提供的户型种类有哪些？",
+      "reference_answer": "锦顺名居提供的户型包括三居室和四居室，其中三居室六种，四居室六种，共计十二种户型。",
+      "category_code": "08",
+      "category_zh": "住宅价格数据分析与房地产市场知识",
+      "category_en": "Housing Price Data Analysis and Real Estate Market Knowledge",
+      "meta_info": {
+        "file_name": "house price.docx",
+        "source_document_id": "08 house price\\house price.docx",
+        "reference_page": [
+          1
+        ]
+      },
+      "source_excerpt": "第1页，楼盘户型"
+    },
+    {
+      "uid": "08-00008",
+      "query": "北京昌平区生命科学园三期楼盘的占地面积、建筑面积和规划户数分别是多少？",
+      "reference_answer": "该楼盘的占地面积为四万一千三百平方米，建筑面积为九万三千平方米，规划户数为八百五十七户。",
+      "category_code": "08",
+      "category_zh": "住宅价格数据分析与房地产市场知识",
+      "category_en": "Housing Price Data Analysis and Real Estate Market Knowledge",
+      "meta_info": {
+        "file_name": "house price.docx",
+        "source_document_id": "08 house price\\house price.docx",
+        "reference_page": [
+          2
+        ]
+      },
+      "source_excerpt": "第2页，楼盘规划信息"
+    },
+    {
+      "uid": "08-00012",
+      "query": "紫京宸园的建筑类型、绿化率和容积率分别是多少？",
+      "reference_answer": "紫京宸园的建筑类型为板楼，绿化率未提供，容积率未提供。",
+      "category_code": "08",
+      "category_zh": "住宅价格数据分析与房地产市场知识",
+      "category_en": "Housing Price Data Analysis and Real Estate Market Knowledge",
+      "meta_info": {
+        "file_name": "house price.docx",
+        "source_document_id": "08 house price\\house price.docx",
+        "reference_page": [
+          3
+        ]
+      },
+      "source_excerpt": "第3页，楼盘规划信息"
+    },
+    {
+      "uid": "08-00015",
+      "query": "紫京宸园提供的户型种类有哪些？",
+      "reference_answer": "紫京宸园提供的户型包括四居室九种和五居室一种，共计十种户型。",
+      "category_code": "08",
+      "category_zh": "住宅价格数据分析与房地产市场知识",
+      "category_en": "Housing Price Data Analysis and Real Estate Market Knowledge",
+      "meta_info": {
+        "file_name": "house price.docx",
+        "source_document_id": "08 house price\\house price.docx",
+        "reference_page": [
+          3
+        ]
+      },
+      "source_excerpt": "第3页，楼盘户型"
+    },
+    {
+      "uid": "08-00018",
+      "query": "万丰海岸城瀚的占地面积、建筑面积和规划户数分别是多少？",
+      "reference_answer": "该楼盘的占地面积为两万零六百一十六平方米，建筑面积为十二万三千六百平方米，规划户数为五百七十户。",
+      "category_code": "08",
+      "category_zh": "住宅价格数据分析与房地产市场知识",
+      "category_en": "Housing Price Data Analysis and Real Estate Market Knowledge",
+      "meta_info": {
+        "file_name": "house price.docx",
+        "source_document_id": "08 house price\\house price.docx",
+        "reference_page": [
+          4
+        ]
+      },
+      "source_excerpt": "第4页，楼盘规划信息"
+    },
+    {
+      "uid": "08-00021",
+      "query": "深圳南山区前海东岸楼盘的参考均价是多少？位于哪个区域？",
+      "reference_answer": "前海东岸的参考均价为每平方米七万两千元，位于深圳南山区。",
+      "category_code": "08",
+      "category_zh": "住宅价格数据分析与房地产市场知识",
+      "category_en": "Housing Price Data Analysis and Real Estate Market Knowledge",
+      "meta_info": {
+        "file_name": "house price.docx",
+        "source_document_id": "08 house price\\house price.docx",
+        "reference_page": [
+          5
+        ]
+      },
+      "source_excerpt": "第5页，楼盘基本信息"
+    },
+    {
+      "uid": "08-00024",
+      "query": "前海东岸的开盘时间和最近交房时间分别是什么时候？",
+      "reference_answer": "前海东岸于二零一六年七月二十三日开盘，最近交房时间为二零一八年三月三十一日。",
+      "category_code": "08",
+      "category_zh": "住宅价格数据分析与房地产市场知识",
+      "category_en": "Housing Price Data Analysis and Real Estate Market Knowledge",
+      "meta_info": {
+        "file_name": "house price.docx",
+        "source_document_id": "08 house price\\house price.docx",
+        "reference_page": [
+          5
+        ]
+      },
+      "source_excerpt": "第5页，楼盘纪事"
+    },
+    {
+      "uid": "08-00028",
+      "query": "名居山河里2的占地面积、建筑面积和规划户数分别是多少？",
+      "reference_answer": "该楼盘的占地面积为六万四千平方米，建筑面积为四十八万平方米，规划户数为一千四百四十户。",
+      "category_code": "08",
+      "category_zh": "住宅价格数据分析与房地产市场知识",
+      "category_en": "Housing Price Data Analysis and Real Estate Market Knowledge",
+      "meta_info": {
+        "file_name": "house price.docx",
+        "source_document_id": "08 house price\\house price.docx",
+        "reference_page": [
+          6
+        ]
+      },
+      "source_excerpt": "第6页，楼盘规划信息"
+    },
+    {
+      "uid": "08-00031",
+      "query": "北京昌平区龙湖恩祥楼盘的参考均价是多少？开发商是哪家公司？",
+      "reference_answer": "该楼盘的参考均价为每平方米四万五千元，开发商为北京新恩祥睿泽置业有限公司。",
+      "category_code": "08",
+      "category_zh": "住宅价格数据分析与房地产市场知识",
+      "category_en": "Housing Price Data Analysis and Real Estate Market Knowledge",
+      "meta_info": {
+        "file_name": "house price.docx",
+        "source_document_id": "08 house price\\house price.docx",
+        "reference_page": [
+          7
+        ]
+      },
+      "source_excerpt": "第7页，楼盘基本信息"
+    },
+    {
+      "uid": "08-00034",
+      "query": "龙湖恩祥楼盘的预计交房时间和开盘时间分别是什么时候？",
+      "reference_answer": "该楼盘预计于二零二八年六月交房，开盘时间未提供。",
+      "category_code": "08",
+      "category_zh": "住宅价格数据分析与房地产市场知识",
+      "category_en": "Housing Price Data Analysis and Real Estate Market Knowledge",
+      "meta_info": {
+        "file_name": "house price.docx",
+        "source_document_id": "08 house price\\house price.docx",
+        "reference_page": [
+          7
+        ]
+      },
+      "source_excerpt": "第7页，楼盘纪事"
+    },
+    {
+      "uid": "08-00037",
+      "query": "中海瑞文里的建筑类型、绿化率和容积率分别是多少？",
+      "reference_answer": "该楼盘的建筑类型为花园洋房和小高层，绿化率未提供，容积率未提供。",
+      "category_code": "08",
+      "category_zh": "住宅价格数据分析与房地产市场知识",
+      "category_en": "Housing Price Data Analysis and Real Estate Market Knowledge",
+      "meta_info": {
+        "file_name": "house price.docx",
+        "source_document_id": "08 house price\\house price.docx",
+        "reference_page": [
+          8
+        ]
+      },
+      "source_excerpt": "第8页，楼盘规划信息"
+    },
+    {
+      "uid": "08-00040",
+      "query": "中海瑞文里提供的户型种类有哪些？",
+      "reference_answer": "该楼盘提供的户型包括三居室三种和四居室一种，共计四种户型。",
+      "category_code": "08",
+      "category_zh": "住宅价格数据分析与房地产市场知识",
+      "category_en": "Housing Price Data Analysis and Real Estate Market Knowledge",
+      "meta_info": {
+        "file_name": "house price.docx",
+        "source_document_id": "08 house price\\house price.docx",
+        "reference_page": [
+          8
+        ]
+      },
+      "source_excerpt": "第8页，楼盘户型"
+    },
+    {
+      "uid": "08-00043",
+      "query": "中建璞园的占地面积、建筑面积和规划户数分别是多少？",
+      "reference_answer": "该楼盘的占地面积未提供，建筑面积为九万二千二百平方米，规划户数未提供。",
+      "category_code": "08",
+      "category_zh": "住宅价格数据分析与房地产市场知识",
+      "category_en": "Housing Price Data Analysis and Real Estate Market Knowledge",
+      "meta_info": {
+        "file_name": "house price.docx",
+        "source_document_id": "08 house price\\house price.docx",
+        "reference_page": [
+          9
+        ]
+      },
+      "source_excerpt": "第9页，楼盘规划信息"
+    },
+    {
+      "uid": "08-00047",
+      "query": "长隆万博悦府的建筑类型、绿化率和容积率分别是多少？",
+      "reference_answer": "该楼盘的建筑类型为塔楼，绿化率为百分之三十五，容积率为三点五零。",
+      "category_code": "08",
+      "category_zh": "住宅价格数据分析与房地产市场知识",
+      "category_en": "Housing Price Data Analysis and Real Estate Market Knowledge",
+      "meta_info": {
+        "file_name": "house price.docx",
+        "source_document_id": "08 house price\\house price.docx",
+        "reference_page": [
+          10
+        ]
+      },
+      "source_excerpt": "第10页，楼盘规划信息"
+    },
+    {
+      "uid": "08-00050",
+      "query": "长隆万博悦府提供的户型种类有哪些？",
+      "reference_answer": "该楼盘提供的户型包括四居室十四种和五居室一种，共计十五种户型。",
+      "category_code": "08",
+      "category_zh": "住宅价格数据分析与房地产市场知识",
+      "category_en": "Housing Price Data Analysis and Real Estate Market Knowledge",
+      "meta_info": {
+        "file_name": "house price.docx",
+        "source_document_id": "08 house price\\house price.docx",
+        "reference_page": [
+          10
+        ]
+      },
+      "source_excerpt": "第10页，楼盘户型"
+    },
+    {
+      "uid": "08-00053",
+      "query": "龙湖亚伦央璟颂的占地面积、建筑面积和规划户数分别是多少？",
+      "reference_answer": "该楼盘的占地面积为四万五千四百四十八平方米，建筑面积为十一万七千三百五十平方米，规划户数为六百七十八户。",
+      "category_code": "08",
+      "category_zh": "住宅价格数据分析与房地产市场知识",
+      "category_en": "Housing Price Data Analysis and Real Estate Market Knowledge",
+      "meta_info": {
+        "file_name": "house price.docx",
+        "source_document_id": "08 house price\\house price.docx",
+        "reference_page": [
+          11
+        ]
+      },
+      "source_excerpt": "第11页，楼盘规划信息"
+    },
+    {
+      "uid": "08-00056",
+      "query": "广州黄埔区中建未来方洲楼盘的参考均价是多少？开发商是哪家公司？",
+      "reference_answer": "该楼盘的参考均价为每平方米四万元，开发商为广州黄埔文冲东片投资有限公司。",
+      "category_code": "08",
+      "category_zh": "住宅价格数据分析与房地产市场知识",
+      "category_en": "Housing Price Data Analysis and Real Estate Market Knowledge",
+      "meta_info": {
+        "file_name": "house price.docx",
+        "source_document_id": "08 house price\\house price.docx",
+        "reference_page": [
+          12
+        ]
+      },
+      "source_excerpt": "第12页，楼盘基本信息"
+    },
+    {
+      "uid": "08-00059",
+      "query": "中建未来方洲的开盘时间和最近交房时间分别是什么时候？",
+      "reference_answer": "该楼盘于二零二四年十月十二日开盘，最近交房时间为二零二七年八月三十一日。",
+      "category_code": "08",
+      "category_zh": "住宅价格数据分析与房地产市场知识",
+      "category_en": "Housing Price Data Analysis and Real Estate Market Knowledge",
+      "meta_info": {
+        "file_name": "house price.docx",
+        "source_document_id": "08 house price\\house price.docx",
+        "reference_page": [
+          12
+        ]
+      },
+      "source_excerpt": "第12页，楼盘纪事"
+    },
+    {
+      "uid": "08-00063",
+      "query": "保利领秀海的占地面积、建筑面积和规划户数分别是多少？",
+      "reference_answer": "该楼盘的占地面积为十四万平方米，建筑面积为二十九万三千平方米，规划户数为三千零二十户。",
+      "category_code": "08",
+      "category_zh": "住宅价格数据分析与房地产市场知识",
+      "category_en": "Housing Price Data Analysis and Real Estate Market Knowledge",
+      "meta_info": {
+        "file_name": "house price.docx",
+        "source_document_id": "08 house price\\house price.docx",
+        "reference_page": [
+          13
+        ]
+      },
+      "source_excerpt": "第13页，楼盘规划信息"
+    },
+    {
+      "uid": "08-00066",
+      "query": "广州白云区越秀天悦云湖楼盘的参考均价是多少？项目特色有哪些？",
+      "reference_answer": "该楼盘的参考均价为每平方米三万五千元，项目特色包括近地铁、公交直达、医疗配套和综合商场。",
+      "category_code": "08",
+      "category_zh": "住宅价格数据分析与房地产市场知识",
+      "category_en": "Housing Price Data Analysis and Real Estate Market Knowledge",
+      "meta_info": {
+        "file_name": "house price.docx",
+        "source_document_id": "08 house price\\house price.docx",
+        "reference_page": [
+          14
+        ]
+      },
+      "source_excerpt": "第14页，楼盘基本信息"
+    },
+    {
+      "uid": "08-00069",
+      "query": "越秀天悦云湖的开盘时间和最近交房时间分别是什么时候？",
+      "reference_answer": "该楼盘于二零二一年八月开盘，最近交房时间为二零二六年十二月。",
+      "category_code": "08",
+      "category_zh": "住宅价格数据分析与房地产市场知识",
+      "category_en": "Housing Price Data Analysis and Real Estate Market Knowledge",
+      "meta_info": {
+        "file_name": "house price.docx",
+        "source_document_id": "08 house price\\house price.docx",
+        "reference_page": [
+          14
+        ]
+      },
+      "source_excerpt": "第14页，楼盘纪事"
+    },
+    {
+      "uid": "08-00072",
+      "query": "品秀星瀚的建筑类型、绿化率和容积率分别是多少？",
+      "reference_answer": "该楼盘的建筑类型为塔楼，绿化率为百分之三十，容积率为二点四一。",
+      "category_code": "08",
+      "category_zh": "住宅价格数据分析与房地产市场知识",
+      "category_en": "Housing Price Data Analysis and Real Estate Market Knowledge",
+      "meta_info": {
+        "file_name": "house price.docx",
+        "source_document_id": "08 house price\\house price.docx",
+        "reference_page": [
+          15
+        ]
+      },
+      "source_excerpt": "第15页，楼盘规划信息"
+    },
+    {
+      "uid": "08-00075",
+      "query": "品秀星瀚提供的户型种类有哪些？",
+      "reference_answer": "该楼盘提供的户型包括四居室三种和五居室一种，共计四种户型。",
+      "category_code": "08",
+      "category_zh": "住宅价格数据分析与房地产市场知识",
+      "category_en": "Housing Price Data Analysis and Real Estate Market Knowledge",
+      "meta_info": {
+        "file_name": "house price.docx",
+        "source_document_id": "08 house price\\house price.docx",
+        "reference_page": [
+          15
+        ]
+      },
+      "source_excerpt": "第15页，楼盘户型"
+    },
+    {
+      "uid": "08-00078",
+      "query": "中国铁建西派云间的占地面积、建筑面积和规划户数分别是多少？",
+      "reference_answer": "该楼盘的占地面积为四万两千四百八十一平方米，建筑面积为十五万零八百平方米，规划户数为六百八十户。",
+      "category_code": "08",
+      "category_zh": "住宅价格数据分析与房地产市场知识",
+      "category_en": "Housing Price Data Analysis and Real Estate Market Knowledge",
+      "meta_info": {
+        "file_name": "house price.docx",
+        "source_document_id": "08 house price\\house price.docx",
+        "reference_page": [
+          16
+        ]
+      },
+      "source_excerpt": "第16页，楼盘规划信息"
+    },
+    {
+      "uid": "08-00082",
+      "query": "翎翠滨江的建筑类型、绿化率和容积率分别是多少？",
+      "reference_answer": "该楼盘的建筑类型为板楼，绿化率为百分之三十五，容积率为二点三零。",
+      "category_code": "08",
+      "category_zh": "住宅价格数据分析与房地产市场知识",
+      "category_en": "Housing Price Data Analysis and Real Estate Market Knowledge",
+      "meta_info": {
+        "file_name": "house price.docx",
+        "source_document_id": "08 house price\\house price.docx",
+        "reference_page": [
+          17
+        ]
+      },
+      "source_excerpt": "第17页，楼盘规划信息"
+    },
+    {
+      "uid": "08-00085",
+      "query": "翎翠滨江提供的户型种类有哪些？",
+      "reference_answer": "该楼盘提供的户型包括三居室一种和四居室一种，共计两种户型。",
+      "category_code": "08",
+      "category_zh": "住宅价格数据分析与房地产市场知识",
+      "category_en": "Housing Price Data Analysis and Real Estate Market Knowledge",
+      "meta_info": {
+        "file_name": "house price.docx",
+        "source_document_id": "08 house price\\house price.docx",
+        "reference_page": [
+          17
+        ]
+      },
+      "source_excerpt": "第17页，楼盘户型"
+    },
+    {
+      "uid": "08-00088",
+      "query": "苏河融景的占地面积、建筑面积和规划户数分别是多少？",
+      "reference_answer": "该楼盘的占地面积为两万两千四百三十八平方米，建筑面积为九万平方米，规划户数为五百五十九户。",
+      "category_code": "08",
+      "category_zh": "住宅价格数据分析与房地产市场知识",
+      "category_en": "Housing Price Data Analysis and Real Estate Market Knowledge",
+      "meta_info": {
+        "file_name": "house price.docx",
+        "source_document_id": "08 house price\\house price.docx",
+        "reference_page": [
+          18
+        ]
+      },
+      "source_excerpt": "第18页，楼盘规划信息"
+    },
+    {
+      "uid": "08-00091",
+      "query": "上海嘉定区大华梧桐樾楼盘的参考均价是多少？项目特色有哪些？",
+      "reference_answer": "该楼盘的参考均价为每平方米三万七千元，项目特色包括公交直达、医疗配套、综合商场和现房。",
+      "category_code": "08",
+      "category_zh": "住宅价格数据分析与房地产市场知识",
+      "category_en": "Housing Price Data Analysis and Real Estate Market Knowledge",
+      "meta_info": {
+        "file_name": "house price.docx",
+        "source_document_id": "08 house price\\house price.docx",
+        "reference_page": [
+          19
+        ]
+      },
+      "source_excerpt": "第19页，楼盘基本信息"
+    },
+    {
+      "uid": "08-00094",
+      "query": "大华梧桐樾的最近交房时间是什么时候？",
+      "reference_answer": "大华梧桐樾的最近交房时间为二零二六年三月三十一日。",
+      "category_code": "08",
+      "category_zh": "住宅价格数据分析与房地产市场知识",
+      "category_en": "Housing Price Data Analysis and Real Estate Market Knowledge",
+      "meta_info": {
+        "file_name": "house price.docx",
+        "source_document_id": "08 house price\\house price.docx",
+        "reference_page": [
+          19
+        ]
+      },
+      "source_excerpt": "第19页，楼盘纪事"
+    },
+    {
+      "uid": "08-00098",
+      "query": "同润新云都会的占地面积、建筑面积和规划户数分别是多少？",
+      "reference_answer": "该楼盘的占地面积为三万两千六百六十平方米，建筑面积为六万五千七百八十五平方米，规划户数为一千一百四十二户。",
+      "category_code": "08",
+      "category_zh": "住宅价格数据分析与房地产市场知识",
+      "category_en": "Housing Price Data Analysis and Real Estate Market Knowledge",
+      "meta_info": {
+        "file_name": "house price.docx",
+        "source_document_id": "08 house price\\house price.docx",
+        "reference_page": [
+          20
+        ]
+      },
+      "source_excerpt": "第20页，楼盘规划信息"
+    },
+    {
+      "uid": "08-00101",
+      "query": "上海宝山区招商时代乐章楼盘的参考均价是多少？开发商是哪家公司？",
+      "reference_answer": "该楼盘的参考均价为每平方米四万九千六百元，开发商为上海招广置业有限公司。",
+      "category_code": "08",
+      "category_zh": "住宅价格数据分析与房地产市场知识",
+      "category_en": "Housing Price Data Analysis and Real Estate Market Knowledge",
+      "meta_info": {
+        "file_name": "house price.docx",
+        "source_document_id": "08 house price\\house price.docx",
+        "reference_page": [
+          21
+        ]
+      },
+      "source_excerpt": "第21页，楼盘基本信息"
+    },
+    {
+      "uid": "08-00104",
+      "query": "招商时代乐章的开盘时间和最近交房时间分别是什么时候？",
+      "reference_answer": "该楼盘于二零二四年五月十二日开盘，最近交房时间为二零二七年五月三十一日。",
+      "category_code": "08",
+      "category_zh": "住宅价格数据分析与房地产市场知识",
+      "category_en": "Housing Price Data Analysis and Real Estate Market Knowledge",
+      "meta_info": {
+        "file_name": "house price.docx",
+        "source_document_id": "08 house price\\house price.docx",
+        "reference_page": [
+          21
+        ]
+      },
+      "source_excerpt": "第21页，楼盘纪事"
+    }
+  ],
+  "source_documents": [
+    "08 house price\\house price.docx"
+  ]
+}
