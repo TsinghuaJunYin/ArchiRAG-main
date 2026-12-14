@@ -1,7 +1,7 @@
 # ArchiRAG
 
 ArchiRAG answers questions over architectural documents using page-level text and image retrieval, bounded retrieval planning, and evidence reading with page citations.
-
+ 
 ## ArchInstruct-QA data release
 
 The ArchInstruct-QA benchmark contains 9,654 question–answer pairs. We provide some selected Chinese-language annotations in the [PDF evaluation query file](data/archinstruct_qa/rag_dataset.json) and the [category 08 housing and real-estate webpage annotations](data/archinstruct_qa/08_housing_price_real_estate_market.json). The [dataset guide](data/archinstruct_qa/README.md) describes the record format and how to identify the supporting sources.
