@@ -63,7 +63,7 @@ For CPU OCR, install `requirements-ocr.txt` in its own environment and pass `--b
 
 PaddleOCR downloads its default model weights on first use. Use `--lang en` for an English collection. For a mixed collection, save a JSON file with one language entry per source, such as `{"manual.pdf":"en","design-guide.pdf":"ch"}`, and pass `--language_map languages.json`. For local PaddleOCR 3 weights, supply the detection and recognition model directories, each containing `inference.yml`. Add `--cls_model_dir` to use a local text-line orientation model. For different local weights per language, pass `--model_profiles` with a JSON file containing the per-language paths.
 
-For an environment with a read-only home directory, set `PADDLE_PDX_CACHE_HOME` to a writable location before running OCR.
+For an environment with a read-only home directory, set `PADDLE_PDX_CACHE_HOME` to a writable location before running OCR. 
 
 Build both indexes in the project environment. The native `vidore/colqwen2-v1.0` adapter loads the base checkpoint specified in its configuration. To pin a run, set `ARCHIRAG_TEXT_EMBED_REVISION`, `ARCHIRAG_VISUAL_EMBED_REVISION`, and `ARCHIRAG_VISUAL_BASE_REVISION` to the respective Hub commit IDs before both indexing and inference. The two visual variables select the adapter and its base independently. Rebuild an index after changing its encoder or checkpoint.
 
